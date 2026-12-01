@@ -38,5 +38,5 @@ WHERE THINGS LIVE
 HABITS
   Pull masterindex before portfolio-wide work
   Bump the build in project.yml on every iOS build, and commit it
-  After a cardzerver API or schema change, update the client apps
+  After a cardzerver API or schema change, update DoubleQross (~/qross)
   After a reboot: agent-sessions restore, then desk up
