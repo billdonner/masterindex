@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:10:37-0600",
+  "generatedAt": "2026-11-30T19:42:26-0600",
   "host": "Mac",
   "sessions": [
     {
@@ -16,6 +16,11 @@
       "entityId": "mahjong-for-men-project",
       "agent": "claude",
       "name": "🤡🤡MENJONG🤡🤡"
+    },
+    {
+      "entityId": "masterindex",
+      "agent": "claude",
+      "name": "masterindex-c2"
     },
     {
       "entityId": "masterindex",
