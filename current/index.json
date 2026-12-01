@@ -1477,10 +1477,10 @@
       "kind": "backend",
       "cluster": "Infrastructure",
       "status": "reference-only",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-01",
       "repo": "~/nagzerver",
       "bundleId": null,
-      "release": "Fly app bd-nagzerver suspended with zero machines; unreachable since 2026-08-18 13:34 (Server Monitor: 51k consecutive timeouts). Kept for reference and occasional testing only. bd-postgres nagz DB and Upstash Redis remain up.",
+      "release": "Not deployed: bd-nagzerver is gone from Fly (unreachable since 2026-08-18), the Upstash Redis was destroyed 2026-11-15, and the nagz databases were dropped 2026-12-01. Source kept for reference only.",
       "description": "Mixed shared production backend serving Nagz, current PickledBalls and legacy PickleFamilia APIs, workin On sync and APNs, plus residual clubwatch transport routes.",
       "dependencies": [
         "Nagz",
@@ -1493,6 +1493,7 @@
         "websiteSource": "local docs"
       },
       "notes": [
+        "2026-12-01: by owner decision the nagz database and nagz_user role were dropped from Fly bd-postgres, and the nagz database and role from the Mac's local Postgres. The unused obo and alities databases and roles were dropped from bd-postgres at the same time (no connections, no recorded transactions); bd-postgres now holds only card_engine and pfolio. Dumps taken first: ~/archive/db-backups/fly-nagz-20261201.dump, fly-obo-20261201.dump, fly-alities-20261201.dump, local-nagz-20261201.dump, and fly-bd-postgres-20261201-globals.sql (roles, no passwords). Local ports 9800-9809, 5173-5175 and 5433 were released in ~/CLAUDE.md. A Nagz revival needs a new database (restore with pg_restore) and a new Redis.",
         "2026-11-15: the Fly-managed Upstash Redis nagz-redis was destroyed by owner decision; nothing used it after bd-nagzerver left Fly. Its password, previously written in server-monitor's config, is removed from current files and is now void. A future Nagz revival needs a new Redis.",
         "2026-11-15 observed: bd-nagzerver no longer appears in the Fly app list at all (previously recorded as suspended with zero machines). Source is kept at ~/nagzerver and the private GitHub repository; owner wants Nagz and Famster code retained.",
         "2026-09-08: Owner decision: nagzerver is retained for reference and occasional testing, not as production infrastructure. The runtime dependency of PickledBalls, workin On, PickleFamilia, Nagz and api.famster.app on nagzerver is to be removed; until each consumer is decoupled, treat that dependency as broken, not merely down.",
