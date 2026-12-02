@@ -2430,7 +2430,7 @@
       "kind": "service",
       "cluster": "Infrastructure",
       "status": "development",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-02",
       "repo": "~/systrix",
       "bundleId": null,
       "release": "Core hosted on Fly since 2026-11-16, inside the bd-flywall machine (reached at https://bd-flywall.fly.dev/systrix behind flywall's password), with its database on that app's 1 GB volume systrix_data since 2026-11-18. ~/Applications/Systrix.app on the Mac reads it. Nothing runs continuously on the Mac.",
@@ -2450,7 +2450,8 @@
         "2026-11-15: flywall (~/flywall) now has its own private repository, github.com/billdonner/flywall. Its nested working clone of server-monitor is not part of that repo; that work is preserved on the flywall-next branch of billdonner/server-monitor.",
         "2026-11-15 (owner): Systrix carries the Apple home-display strategy that SharedSpaceLab previously held, and is the intended home of the monitoring rebuild that replaces server-monitor. It is updated when one of the other apps requires it rather than on its own schedule.",
         "2026-11-15 (owner): App Feedback and the other terminal monitors may later be integrated here or into a combined monitor. flywall (the Fly Infrastructure Desk at ~/flywall; see the flywall entity) is kept separate for now.",
-        "Local prototype per README: SQLite registry and observation storage, collector leases, loopback-only Core API, YAML dashboard decoder/validator; optional live Fly Machine collector via FLY_API_TOKEN."
+        "Local prototype per README: SQLite registry and observation storage, collector leases, loopback-only Core API, YAML dashboard decoder/validator; optional live Fly Machine collector via FLY_API_TOKEN.",
+        "2026-12-02: Databases dashboard is live. A login-only role `systrix_reader` (member of pg_monitor, no table access) exists on bd-postgres, bd-grubber-db and bd-collective-db; their addresses are the secret SYSTRIX_POSTGRES_TARGETS on bd-flywall. The Mac app has an icon (Deploy/make-icon.swift). Failed pushes are judged on today's count."
       ]
     },
     {
