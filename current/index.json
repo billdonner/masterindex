@@ -2570,6 +2570,7 @@
         "webApp": null
       },
       "notes": [
+        "2026-12-02 (owner wording): 1041soft.com describes this app only as \"Private app for friends of Nick\" (a card on 1041soft.com/testflight/, marked By invitation, with no link). Do not add a longer description or an invitation link there.",
         "2026-12-02 (owner decisions): the library is streamed, never downloaded; the full-download option was removed from the app in build 25. No store release of any kind, on any platform. Phones, tablets and TVs get a web app that works in any current browser and is shown on a TV by screen mirroring; it uses the same codes and the same encrypted files. links.webApp is null until the page is uploaded and checked.",
         "2026-12-02: the master copy of the pictures is the encrypted disk image ~/Downloads/NicksPicks-Library.dmg on Bill's Mac; the streamed files are made from it with site/stream.sh and the Keychain item \"NicksPicks stream key\", which must be kept. Uploads to the web host are run by Bill (site/upload_stream.sh, site/upload.sh); the SFTP password is never given to an agent. The web host blocked this Mac for about an hour after some 56,000 quick requests, so do not bulk-check it.",
         "2026-12-01: added to MasterIndex. Owner's statement: everything is password protected, each user has a different password distributed by Adrian, and the app is expected to remain in TestFlight permanently.",
