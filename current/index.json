@@ -2491,7 +2491,7 @@
       "links": {
         "github": "https://github.com/billdonner/mahjong-for-men"
       },
-      "release": "Version 0.5.0 (build 27) builds and runs locally on iPhone simulator and Mac; the seven-phase, twenty-one-mission campaign plus three Table Night replays is playable. Shown on screen as MenJong. Not on TestFlight; no App Store Connect record.",
+      "release": "Version 0.5.0 (build 28) builds and runs locally on iPhone simulator and Mac; the seven-phase, twenty-one-mission campaign plus three Table Night replays is playable. Shown on screen as MenJong. Not on TestFlight; no App Store Connect record.",
       "lastModified": "2026-11-19",
       "notes": [
         "2026-11-15 (owner decisions): American Mahjong (the card-based game). \"A male slant\" means the tutorial has a video-game feel. iPhone and Mac are built together from the start with separate interfaces, not one shared layout; the Mac app gets a full menu system. The app is to have a relationship to Screenker (not yet defined). Android is a possible later platform.",
@@ -2502,7 +2502,7 @@
         "2026-11-16 (owner): the tutorial must teach mechanics by forcing, not by briefing text (\"these are men who ignore detail until forced\"). Build 3 adds a guided drill that refuses wrong moves and says why.",
         "2026-11-19 (owner: \"finish tutorial and keep working until the critics are happy\"): version 0.5.0, build 17. Phase 7 added, 21 missions: a 35-line Club Card in the League's nine sections, copying lines from the player's own card (kept on the device), Table Law, four set-piece Close Calls, and an uncoached four-player Real Table where opponents call and win and a wrong Mah Jongg kills the hand. Codex critics on \"can he sit down at a real table\": from no, 4/10 to all four satisfied at 9/10 (three answer \"yes, with a friend at his elbow\"). 31 engine tests and the 21-mission iPhone UI test pass; the Mac app builds but was not played by hand.",
         "2026-12-01: builds 18 to 26. App icon (a mahogany mahjong tile) and on-screen name MenJong; a Codex rules and code review with fixes (build 23); then a design pass chosen by the owner from six critics and two judges: tile sounds and haptics, a felt table with opponent racks, wall bar and tile motion, a Mac-native pass (card inspector, one-row rack, toolbar, keyboard line entry, Settings), and Table Night replays after the campaign.",
-        "2026-12-02: build 27. The owner found the mahogany icon too woody; the icon is now a white red-dragon tile whose character is drawn as a circuit trace, on a dark circuit board. The Mac app is installed at ~/Applications/MenJong.app."
+        "2026-12-02: build 27. The owner found the mahogany icon too woody; the icon is now a white red-dragon tile whose character is drawn as a circuit trace, on a dark circuit board; build 28 added neon glow. The Mac app is installed at ~/Applications/MenJong.app."
       ],
       "provenance": {
         "observedAt": "2026-11-15T17:19:28-06:00",
