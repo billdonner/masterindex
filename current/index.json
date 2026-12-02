@@ -1391,7 +1391,7 @@
       "kind": "service",
       "cluster": "Grubber",
       "status": "live",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-02",
       "repo": "~/grubber",
       "bundleId": null,
       "release": "Live read service at bd-grubber.fly.dev; APNs device registration/push, fast topic updates, public live progress, aggregate artifact monitor, Fly Postgres artifact snapshots, and Fly-side brand/news analysis are deployed",
@@ -1426,7 +1426,8 @@
         "2026-08-28 owner direction: Grubber should be the product name for both the service and the iOS/Mac client. SentiPods remains the current ASC app name/bundle record until the rename is explicitly executed.",
         "Architecture note: Grubber is multi-client today, not true multi-tenant; there is no tenant/account isolation model yet.",
         "2026-08-29: multi-tenant auth shipped and deployed (image deployment-01M17SPFJF86441EP6F1DKTBP1): grubber_auth.clients in shared Fly Postgres stores SHA-256 key hashes; api/auth.py merges env GRUBBER_API_KEYS (wins) with a 60s-TTL stale-ok DB cache shared by /api/v1 and /mcp; CLI grubber clients add/list/enable/disable. X-Client-Key contract unchanged. Live-verified: minted demo-tenant key served 200 on /api/v1/shows, then disabled.",
-        "2026-08-30: Codex CLI review (codex-cli 0.151.0) of the editions + multi-tenant work found 3 issues, all fixed same day in commit after 3487495: auth DB key-cache refresh made single-flight (was an unauthenticated Postgres-dial-per-request DoS lever), weekly editions no longer drop topics that went stale mid-week, and /api/v1/editions answers empty/404 instead of 500 when the corpus predates the editions table. 279 tests pass. First editions published to production 2026-08-30 (daily-2026-08-29, weekly-2026-08-30) via manual build + Tigris sync + machine restart; producer takes over at its next 06 UTC tick."
+        "2026-08-30: Codex CLI review (codex-cli 0.151.0) of the editions + multi-tenant work found 3 issues, all fixed same day in commit after 3487495: auth DB key-cache refresh made single-flight (was an unauthenticated Postgres-dial-per-request DoS lever), weekly editions no longer drop topics that went stale mid-week, and /api/v1/editions answers empty/404 instead of 500 when the corpus predates the editions table. 279 tests pass. First editions published to production 2026-08-30 (daily-2026-08-29, weekly-2026-08-30) via manual build + Tigris sync + machine restart; producer takes over at its next 06 UTC tick.",
+        "2026-12-02 (owner): Grubber's Postgres database (schemas brand_universe and grubber_auth, 29 MB) moved from bd-grubber-db into the shared server bd-postgres (PostgreSQL 18) as database `grubber`, owned by role `grubber`, which is no longer a superuser. DATABASE_URL on bd-grubber was replaced (new password, host bd-postgres.internal). Row counts matched on all 9 tables. bd-grubber-db is stopped and awaits deletion by the owner; dumps are ~/archive/db-backups/fly-grubber-20261202.dump and .sql.gz."
       ]
     },
     {
@@ -1535,7 +1536,7 @@
       "kind": "backend",
       "cluster": "Flasherz",
       "status": "live",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-02",
       "repo": "~/cardzerver",
       "bundleId": null,
       "release": "Live on Fly at bd-cardzerver.fly.dev; machine version 134 started with passing health check",
@@ -1559,7 +1560,8 @@
         "2026-09-11 follow-up: feature/scoredux 15290cb pushed and deployed; /api/v3/daily-scores applies progress-scaled losses in an isolated v3 table. 164 backend tests passed and live leaderboard GET returned 200. This supersedes the v2 deployment below; preserve feature/scoredux before any main redeploy.",
         "2026-09-11: feature/scoredux commit 909f171 deployed to bd-cardzerver; versioned /api/v2/daily-scores and challenge scoring checks are live, 164 backend tests passed. Preserve these changes before any main-branch redeploy. Canonical ~/card-engine was absent; working checkout is /private/tmp/scoredux-card-engine and branch is pushed to GitHub.",
         "The 256 MB Fly machine was OOM-killed and restarted on 2026-08-13; direct /health is currently 200.",
-        "One of the main architecture ambiguities in the inventory."
+        "One of the main architecture ambiguities in the inventory.",
+        "2026-12-02 (owner): the shared Fly server bd-postgres was rebuilt on PostgreSQL 18.7 (postgres:18-alpine, machine 08030edae6d378 'pg18', new 3 GB volume pg18_data mounted at /var/lib/postgresql). card_engine and pfolio were copied by dump and restore; every table's row count matched and client passwords carried over unchanged, so no app secret changed. The PostgreSQL 16 machine d8d1049c125d78 and its volume are stopped and kept for rollback (it is set read-only: undo with ALTER SYSTEM RESET default_transaction_read_only before reuse)."
       ]
     },
     {
@@ -1760,7 +1762,8 @@
         "pfolio-mcp: 16-tool stdio MCP server, registered in Claude Code. Deliberately an HTTP client over the API, never a second DB client.",
         "Open: paid-app entitlement table exists (migration 018) but nothing reads it; Plaid Investments production access still pending Plaid review.",
         "All work merged to main 2026-08-09; every PR closed in both repos. Steve's four PRs were closed as superseded on 2026-08-08 with comments tracing where the work landed, and his classification backlog moved to issue #7 so it did not close with PR #3.",
-        "Observed 2026-10-25: named TOML family fixtures can seed independent local databases, including the baseline $6.28M sample family and a retired 70/30 couple scenario; tests cover totals and target allocation groups."
+        "Observed 2026-10-25: named TOML family fixtures can seed independent local databases, including the baseline $6.28M sample family and a retired 70/30 couple scenario; tests cover totals and target allocation groups.",
+        "2026-12-02 (owner): the shared Fly server bd-postgres was rebuilt on PostgreSQL 18.7 (postgres:18-alpine, machine 08030edae6d378 'pg18', new 3 GB volume pg18_data mounted at /var/lib/postgresql). card_engine and pfolio were copied by dump and restore; every table's row count matched and client passwords carried over unchanged, so no app secret changed. The PostgreSQL 16 machine d8d1049c125d78 and its volume are stopped and kept for rollback (it is set read-only: undo with ALTER SYSTEM RESET default_transaction_read_only before reuse)."
       ]
     },
     {
@@ -2451,7 +2454,8 @@
         "2026-11-15 (owner): Systrix carries the Apple home-display strategy that SharedSpaceLab previously held, and is the intended home of the monitoring rebuild that replaces server-monitor. It is updated when one of the other apps requires it rather than on its own schedule.",
         "2026-11-15 (owner): App Feedback and the other terminal monitors may later be integrated here or into a combined monitor. flywall (the Fly Infrastructure Desk at ~/flywall; see the flywall entity) is kept separate for now.",
         "Local prototype per README: SQLite registry and observation storage, collector leases, loopback-only Core API, YAML dashboard decoder/validator; optional live Fly Machine collector via FLY_API_TOKEN.",
-        "2026-12-02: Databases dashboard is live. A login-only role `systrix_reader` (member of pg_monitor, no table access) exists on bd-postgres, bd-grubber-db and bd-collective-db; their addresses are the secret SYSTRIX_POSTGRES_TARGETS on bd-flywall. The Mac app has an icon (Deploy/make-icon.swift). Failed pushes are judged on today's count."
+        "2026-12-02: Databases dashboard is live. A login-only role `systrix_reader` (member of pg_monitor, no table access) exists on bd-postgres, bd-grubber-db and bd-collective-db; their addresses are the secret SYSTRIX_POSTGRES_TARGETS on bd-flywall. The Mac app has an icon (Deploy/make-icon.swift). Failed pushes are judged on today's count.",
+        "2026-12-02: Databases dashboard now reads two servers (bd-postgres, bd-collective-db); the bd-grubber-db target was removed when Grubber's database moved into bd-postgres."
       ]
     },
     {
