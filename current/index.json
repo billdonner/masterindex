@@ -2524,7 +2524,7 @@
       "kind": "service",
       "cluster": "Infrastructure",
       "status": "active",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-02",
       "repo": "~/flywall",
       "bundleId": null,
       "release": "Public copy deployed to Fly app bd-flywall on 2026-11-15 (https://bd-flywall.fly.dev, password protected). A local copy also runs on the Mac at port 8765.",
@@ -2536,6 +2536,7 @@
         "github": "https://github.com/billdonner/flywall"
       },
       "notes": [
+        "2026-12-02 (owner approval): the NicksPicks code desk runs in this machine (POST /nickspicks/unlock, keeper's page /nickspicks/, outside the board's password; secrets NICKSPICKS_PASSPHRASE and NICKSPICKS_ADMIN_KEY; state in /data/nickspicks.json). Unlock answers now name https://billdonner.com in Access-Control-Allow-Origin so the NicksPicks web app can call it from a browser.",
         "2026-12-01: the image now carries psql for Systrix's database statistics, and POST /systrix/v1/incidents/clear (behind the board's password) clears Systrix's recovered warnings. Deployed from the committed tree only: another session's uncommitted NicksPicks code-desk work in ~/flywall was left out and is not deployed.",
         "2026-11-18 (owner decision): bd-flywall gained a 1 GB Fly volume, systrix_data, mounted at /data and used only by Systrix Core's database. The server also passes one write route, POST /systrix/v1/ingest, to the Core for App Feedback's pushes; it is not behind the board's password and is guarded by the bearer token in the secret SYSTRIX_INGEST_TOKEN (Mac copy: Keychain item com.billdonner.app-feedback.systrix-ingest). The Systrix Fly fleet dashboard now lists every attached volume.",
         "2026-11-17: fly.toml gained SYSTRIX_CARDZERVER_APP and SYSTRIX_CARDZERVER_URL, so the hosted Systrix Core also reads cardzerver over Fly's private network. The board itself is unchanged.",
@@ -2552,20 +2553,25 @@
       "kind": "app",
       "cluster": "Standalone",
       "status": "testflight-external",
-      "lastModified": "2026-11-30",
+      "lastModified": "2026-12-02",
       "repo": "~/nickspicks",
       "bundleId": "com.billdonner.nickspicks",
-      "release": "1.0.0 (22), macOS, on TestFlight through a public link. It is meant to stay in TestFlight permanently; no App Store release is planned.",
-      "distribution": "TestFlight external testers, permanently; never App Store. The app is useless without the library, which is an encrypted disk image; each person gets their own six-character code, handed out by Adrian.",
-      "description": "Read-only viewer for a private archive of about 28,000 captioned pictures: albums, caption search, slideshows for a TV. The Mac app (SwiftUI, XcodeGen) downloads the encrypted library, unlocks it with a personal code, and serves it on 127.0.0.1:9940, where the nickspicks MCP server drives the screen. Everything is password protected. The iPhone and iPad app is shelved (source kept in app/iOS).",
-      "dependencies": [],
+      "release": "1.0.0 (25), macOS, on TestFlight through a public link (25 awaiting Apple's beta review for outside testers on 2026-12-02; internal testers have it). It is meant to stay in TestFlight permanently; no App Store release is planned. A web app for phones, tablets and TVs is being built at https://billdonner.com/nickspicks/app/ (not yet published).",
+      "distribution": "Limited to friends of Nick; never any store. Mac: TestFlight external testers, permanently. Phones, tablets and TVs: a web app opened by link (in development). Either is useless without a personal six-character code, which Adrian makes and cancels at https://bd-flywall.fly.dev/nickspicks/ with the admin key; a code works on 5 devices.",
+      "description": "Read-only viewer for a private archive of about 28,000 captioned pictures: albums, subjects, search by caption and content, similar pictures, slideshows for a TV. Since build 24 nothing is downloaded: every picture is a separately encrypted file on billdonner.com/nickspicks/stream/, fetched and unlocked as it is looked at. A personal code is traded for the library's passphrase by the code desk inside bd-flywall; the passphrase opens a small encrypted companion file holding the library's key, picture list and labels. The Mac app (SwiftUI, XcodeGen) serves the library on 127.0.0.1:9940, where the nickspicks MCP server drives the screen. The iPhone and iPad app is shelved (source kept in app/iOS); phones are to be served by the web app instead.",
+      "dependencies": [
+        "flywall"
+      ],
       "links": {
         "github": "https://github.com/billdonner/nickspicks",
         "website": "https://billdonner.com/nickspicks/",
         "testFlight": "https://testflight.apple.com/join/NMCaMMJb",
-        "appStore": null
+        "appStore": null,
+        "webApp": null
       },
       "notes": [
+        "2026-12-02 (owner decisions): the library is streamed, never downloaded; the full-download option was removed from the app in build 25. No store release of any kind, on any platform. Phones, tablets and TVs get a web app that works in any current browser and is shown on a TV by screen mirroring; it uses the same codes and the same encrypted files. links.webApp is null until the page is uploaded and checked.",
+        "2026-12-02: the master copy of the pictures is the encrypted disk image ~/Downloads/NicksPicks-Library.dmg on Bill's Mac; the streamed files are made from it with site/stream.sh and the Keychain item \"NicksPicks stream key\", which must be kept. Uploads to the web host are run by Bill (site/upload_stream.sh, site/upload.sh); the SFTP password is never given to an agent. The web host blocked this Mac for about an hour after some 56,000 quick requests, so do not bulk-check it.",
         "2026-12-01: added to MasterIndex. Owner's statement: everything is password protected, each user has a different password distributed by Adrian, and the app is expected to remain in TestFlight permanently.",
         "2026-12-01: private GitHub repository created and all 30 commits pushed; before that the history existed only on this Mac. The Mac still has no Time Machine destination."
       ]
