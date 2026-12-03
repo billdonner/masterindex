@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:15:14-0600",
+  "generatedAt": "2026-12-03T13:53:31-0600",
   "host": "Mac",
   "sessions": [
     {
@@ -11,11 +11,6 @@
       "entityId": "camera-stream",
       "agent": "claude",
       "name": "📸📸 C A M E R A 📸📸"
-    },
-    {
-      "entityId": "flywall",
-      "agent": "claude",
-      "name": "NICKNICK"
     },
     {
       "entityId": "mahjong-for-men-project",
