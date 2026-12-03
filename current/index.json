@@ -51,7 +51,7 @@
     "ascApps": 22,
     "mappedAscApps": 21,
     "unmatchedAscApps": 1,
-    "activeRepos": 58,
+    "activeRepos": 59,
     "clusters": 19,
     "liveServices": 6,
     "collaborators": 3,
@@ -821,6 +821,29 @@
     }
   ],
   "entities": [
+    {
+      "id": "camera-stream",
+      "name": "CameraStream",
+      "kind": "app",
+      "cluster": "Standalone",
+      "status": "development",
+      "lastModified": "2026-12-03",
+      "repo": "~/camera-stream",
+      "bundleId": "com.billdonner.camerastream",
+      "release": "Not released and nothing deployed. Debug builds on the owner's devices only: iOS build 14 (iPhone SE and iPhone 18 Pro Max), Android build 5 (one Galaxy S20). The ingest server has only run on the Mac for tests.",
+      "description": "A phone's camera shown live on another phone on the same Wi-Fi and, at the same time, uploaded over TLS to a server that records it without re-encoding. One app each for iOS and Android with Camera and Monitor modes, a Swift ingest server for Linux, and a shared wire protocol (CSTR v1) with Swift and Kotlin codecs.",
+      "dependencies": [],
+      "links": {
+        "website": null,
+        "appStore": null,
+        "github": "https://github.com/billdonner/camera-stream"
+      },
+      "notes": [
+        "2026-12-03: stages P0 (protocol, frozen 2026-12-02), P1 (iOS to iOS on the LAN), P2 (server recording and dual path, local network only) and P3 (Android; all four camera/monitor pairings, Android to Android shown with an emulator because there is one Android phone) are built and measured; reports are docs/p0-report.md to docs/p3-report.md in the repo. P4 (fault injection and endurance) is not started and waits for the owner to accept P3.",
+        "2026-12-03: files to host the ingest server on Fly are in server/deploy but no Fly app, volume or address has been created. The GitHub repository is private.",
+        "Ports 9800-9809 on localhost and the LAN (see the port registry in ~/CLAUDE.md)."
+      ]
+    },
     {
       "id": "expunger-app",
       "name": "Expunger",
@@ -3182,6 +3205,13 @@
       "last2026Commit": "2026-11-30",
       "kind": "app",
       "role": "NicksPicks Mac app, the older Python viewer and MCP server, and the download page source for billdonner.com/nickspicks. Private GitHub repository since 2026-12-01."
+    },
+    {
+      "repo": "~/camera-stream",
+      "branch": "main",
+      "last2026Commit": "2026-12-03",
+      "kind": "app",
+      "role": "CameraStream iOS and Android apps, the Swift ingest server, and the CSTR protocol with its Swift and Kotlin codecs and conformance vectors. Private GitHub repository."
     }
   ],
   "gaps": [
