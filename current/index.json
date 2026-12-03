@@ -838,7 +838,7 @@
       "lastModified": "2026-12-03",
       "repo": "~/camera-stream",
       "bundleId": "com.billdonner.camerastream",
-      "release": "Not released to any store. Debug builds on the owner's devices: iOS build 15 (iPhone SE and iPhone 18 Pro Max), Android build 5 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
+      "release": "Not released to any store. Debug builds on the owner's devices: iOS build 15 (iPhone SE and iPhone 18 Pro Max), Android build 6 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
       "description": "A phone's camera shown live on another phone on the same Wi-Fi and, at the same time, uploaded over TLS to a server that records it without re-encoding. One app each for iOS and Android with Camera and Monitor modes, a Swift ingest server for Linux, and a shared wire protocol (CSTR v1) with Swift and Kotlin codecs.",
       "dependencies": [
         "bd-camerastream.fly.dev"
@@ -851,7 +851,7 @@
       "notes": [
         "2026-12-03: stages P0 (protocol, frozen 2026-12-02), P1 (iOS to iOS on the LAN), P2 (server recording and dual path, local network only) and P3 (Android; all four camera/monitor pairings, Android to Android shown with an emulator because there is one Android phone) are built and measured; reports are docs/p0-report.md to docs/p3-report.md in the repo. P4 (fault injection and endurance) is not started and waits for the owner to accept P3.",
         "2026-12-03: the ingest server was deployed to Fly by the owner as bd-camerastream (region ewr, one shared-cpu-1x machine, 10 GB volume cstr_data, dedicated IPv4): raw TCP on 9801 (upload) and 9802 (status) with the server's own TLS 1.3; phones pin its self-signed certificate. Checked that day: an iPhone SE uploaded 131 s over the internet with no gap. Recordings stay on the volume and nothing deletes them yet (about 0.9 GB per camera-hour), so retention must be built before a camera is left running. Deploy with scripts/deploy-server.sh in the repo. The GitHub repository is private.",
-        "2026-12-03: camera zoom added, from the camera or from a monitor (CSTR camera-control messages, sent only to peers that advertise the capability). iOS done; Android in progress.",
+        "2026-12-03: camera zoom added, from the camera or from a monitor (CSTR camera-control messages, sent only to peers that advertise the capability). Checked between two iPhones and a Galaxy S20 in four combinations; not yet tried by hand.",
         "Ports 9800-9809 on localhost and the LAN (see the port registry in ~/CLAUDE.md)."
       ]
     },
