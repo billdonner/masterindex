@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:21:50-0600",
+  "generatedAt": "2026-12-02T21:30:01-0600",
   "host": "Mac",
   "sessions": [
     {
@@ -26,11 +26,6 @@
       "entityId": "murdl-app",
       "agent": "claude",
       "name": "👅👅MUMURDL👅👅"
-    },
-    {
-      "entityId": "nickspicks-app",
-      "agent": "claude",
-      "name": "nickspicks-29"
     },
     {
       "entityId": "picklefamilia-umbrella",
