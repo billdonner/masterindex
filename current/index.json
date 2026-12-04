@@ -838,7 +838,7 @@
       "lastModified": "2026-12-04",
       "repo": "~/camera-stream",
       "bundleId": "com.billdonner.camerastream",
-      "release": "Not released to any store. Debug builds on the owner's devices: iOS build 19 (iPhone SE, iPhone 18 Pro Max and an iPad Pro), Android build 7 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
+      "release": "Not released to any store. Debug builds on the owner's devices: iOS build 20 (iPhone SE, iPhone 18 Pro Max and an iPad Pro), Android build 7 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
       "description": "A phone's camera shown live on another phone on the same Wi-Fi and, at the same time, uploaded over TLS to a server that records it without re-encoding. One app each for iOS and Android with Camera and Monitor modes, a Swift ingest server for Linux, and a shared wire protocol (CSTR v1) with Swift and Kotlin codecs.",
       "dependencies": [
         "bd-camerastream.fly.dev"
