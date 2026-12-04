@@ -1,56 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:53:31-0600",
+  "generatedAt": "2026-12-04T01:10:10-0600",
   "host": "Mac",
-  "sessions": [
-    {
-      "entityId": "app-feedback-inbox",
-      "agent": "claude",
-      "name": "APPFEEDBACK"
-    },
-    {
-      "entityId": "camera-stream",
-      "agent": "claude",
-      "name": "📸📸 C A M E R A 📸📸"
-    },
-    {
-      "entityId": "mahjong-for-men-project",
-      "agent": "claude",
-      "name": "🤡🤡MENJONG🤡🤡"
-    },
-    {
-      "entityId": "masterindex",
-      "agent": "claude",
-      "name": "😟😟😟😟😟😟"
-    },
-    {
-      "entityId": "murdl-app",
-      "agent": "claude",
-      "name": "👅👅MUMURDL👅👅"
-    },
-    {
-      "entityId": "picklefamilia-umbrella",
-      "agent": "claude",
-      "name": "🥶🥶PickleFamilia🥶🥶"
-    },
-    {
-      "entityId": "qross-app",
-      "agent": "claude",
-      "name": "😎😎QROSS😎😎"
-    },
-    {
-      "entityId": "screenker-asc-app",
-      "agent": "claude",
-      "name": "✅✅SCREENKER✅✅"
-    },
-    {
-      "entityId": "systrix",
-      "agent": "claude",
-      "name": "SYSTRIX"
-    },
-    {
-      "entityId": "systrix",
-      "agent": "claude",
-      "name": "systrix-35"
-    }
-  ]
+  "sessions": []
 }
