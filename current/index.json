@@ -839,7 +839,7 @@
       "repo": "~/camera-stream",
       "bundleId": "com.billdonner.camerastream",
       "release": "Not released to any store. Debug builds on the owner's devices: iOS build 28 on an iPad Pro, 24 on an iPhone SE, an iPhone 18 Pro Max and an iPad Air, Android build 9 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
-      "description": "A phone's camera shown live on another phone on the same Wi-Fi and, at the same time, uploaded over TLS to a server that records it without re-encoding. One app each for iOS and Android with Camera and Monitor modes, a Swift ingest server for Linux, a way for a monitor elsewhere to watch one camera live through that server (built 2026-12-05, not yet on the hosted server), and a shared wire protocol (CSTR v1) with Swift and Kotlin codecs.",
+      "description": "A phone's camera shown live on another phone on the same Wi-Fi and, at the same time, uploaded over TLS to a server that records it without re-encoding. One app each for iOS and Android with Camera and Monitor modes, a Swift ingest server for Linux, a way for a monitor elsewhere to watch one camera live through that server (built 2026-12-05, on the hosted server since the owner redeployed it that day), and a shared wire protocol (CSTR v1) with Swift and Kotlin codecs.",
       "dependencies": [
         "bd-camerastream.fly.dev"
       ],
@@ -854,7 +854,8 @@
         "2026-12-03: camera zoom added, from the camera or from a monitor (CSTR camera-control messages, sent only to peers that advertise the capability). Checked between two iPhones and a Galaxy S20 in four combinations; the owner tried it by hand the same day and reported it works well.",
         "Ports 9800-9809 on localhost and the LAN (see the port registry in ~/CLAUDE.md).",
         "2026-12-04: up to four cameras. Server: a limit by total size (8 GB on the hosted settings, beside 8 hours) and four cameras at once in the tests. Apps (iOS 17, Android 7): cameras have distinct, stable network names, a monitor remembers each camera's pairing code and its server panel follows the camera being watched. Checked with two iPhones as cameras. Not on the hosted server until the owner redeploys with four camera IDs; four real cameras at once not tried (three phones).",
-        "2026-12-05: the owner accepted P4 with its open gaps carried forward (docs/p4-report.md). P5 was built the same day for the server and iOS: a monitor watches one camera live through the ingest server with a viewer token (protocol section 3.11, docs/p5-report.md). Tried on the Mac and on two iPads on one Wi-Fi only; nothing measured over the internet; the hosted server does not have it until the owner redeploys; not on Android; not accepted."
+        "2026-12-05: the owner accepted P4 with its open gaps carried forward (docs/p4-report.md). P5 was built the same day for the server and iOS: a monitor watches one camera live through the ingest server with a viewer token (protocol section 3.11, docs/p5-report.md). Tried on the Mac and on two iPads on one Wi-Fi only; nothing measured over the internet; the hosted server does not have it until the owner redeploys; not on Android; not accepted.",
+        "2026-12-05: the owner redeployed the hosted server; one 62 s run through it (iPad Air camera, iPhone monitor, both at the owner's home): 1,851 frames decoded, 0 reconnects, round trip phone to server p50 46 / p95 107 ms (docs/p5-report.md). A monitor known to be on another or a mobile network has not been measured; P5 is not accepted."
       ]
     },
     {
