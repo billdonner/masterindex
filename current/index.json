@@ -2535,7 +2535,7 @@
       "links": {
         "github": "https://github.com/billdonner/mahjong-for-men"
       },
-      "release": "Version 0.5.0 (build 30) builds and runs locally on iPhone simulator and Mac; the seven-phase, twenty-one-mission campaign plus three Table Night replays is playable. Shown on screen as MenJong. Not on TestFlight; no App Store Connect record.",
+      "release": "Version 0.5.0 (build 31) builds and runs locally on iPhone simulator and Mac; the seven-phase, twenty-one-mission campaign plus three Table Night replays is playable. Shown on screen as MenJong. Not on TestFlight; no App Store Connect record.",
       "lastModified": "2026-11-19",
       "notes": [
         "2026-11-15 (owner decisions): American Mahjong (the card-based game). \"A male slant\" means the tutorial has a video-game feel. iPhone and Mac are built together from the start with separate interfaces, not one shared layout; the Mac app gets a full menu system. The app is to have a relationship to Screenker (not yet defined). Android is a possible later platform.",
