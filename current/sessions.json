@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:45:29-0600",
+  "generatedAt": "2026-12-10T14:37:21-0600",
   "host": "Mac",
   "sessions": [
     {
@@ -51,11 +51,6 @@
       "entityId": "systrix",
       "agent": "claude",
       "name": "SYSTRIX"
-    },
-    {
-      "entityId": "systrix",
-      "agent": "claude",
-      "name": "systrix-35"
     }
   ]
 }
