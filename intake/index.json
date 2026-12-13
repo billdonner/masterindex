@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T17:19:29-06:00",
+  "generatedAt": "2026-12-13T12:18:13-06:00",
   "schemaVersion": "1.0",
   "description": "Reviewable project ideas captured before they become provisioned MasterIndex entities.",
   "defaults": {
@@ -46,6 +46,84 @@
       "provision": {
         "directory": "/Users/billdonner/mahjong-for-men",
         "githubUrl": "https://github.com/billdonner/mahjong-for-men",
+        "masterIndexRegistered": true
+      }
+    },
+    {
+      "id": "voicekit-project",
+      "name": "VoiceKit",
+      "slug": "voicekit",
+      "purpose": "Shared Swift package for voice-only app modes: on-device speech in, system voice out, audio session rules, turn-taking loop, spoken-number parsing. Used by GoodSums first, then PickleFamilia's Talk mode and possibly DoubleQross; later the CarPlay voice screen.",
+      "kind": "package",
+      "state": "provisioned",
+      "createdAt": "2026-12-13T12:17:53-06:00",
+      "lastModified": "2026-12-13T12:18:07-06:00",
+      "proposed": {
+        "directory": "~/voicekit",
+        "github": {
+          "owner": "billdonner",
+          "name": "voicekit",
+          "visibility": "private"
+        },
+        "cluster": "Incubator",
+        "entityStatus": "incubating"
+      },
+      "openDecisions": [
+        "Choose the initial user/platform and product-line posture.",
+        "Confirm the project kind before its first implementation milestone.",
+        "Keep the GitHub repository private unless its release plan explicitly changes."
+      ],
+      "provenance": {
+        "observedAt": "2026-12-13T12:17:53-06:00",
+        "source": {
+          "kind": "owner-intake",
+          "authority": "owner-report"
+        },
+        "confidence": "reported"
+      },
+      "provisionedAt": "2026-12-13T12:18:07-06:00",
+      "provision": {
+        "directory": "/Users/billdonner/voicekit",
+        "githubUrl": "https://github.com/billdonner/voicekit",
+        "masterIndexRegistered": true
+      }
+    },
+    {
+      "id": "sums-project",
+      "name": "GoodSums",
+      "slug": "sums",
+      "purpose": "Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app.",
+      "kind": "app",
+      "state": "provisioned",
+      "createdAt": "2026-12-13T12:17:53-06:00",
+      "lastModified": "2026-12-13T12:18:13-06:00",
+      "proposed": {
+        "directory": "~/sums",
+        "github": {
+          "owner": "billdonner",
+          "name": "sums",
+          "visibility": "private"
+        },
+        "cluster": "Incubator",
+        "entityStatus": "incubating"
+      },
+      "openDecisions": [
+        "Choose the initial user/platform and product-line posture.",
+        "Confirm the project kind before its first implementation milestone.",
+        "Keep the GitHub repository private unless its release plan explicitly changes."
+      ],
+      "provenance": {
+        "observedAt": "2026-12-13T12:17:53-06:00",
+        "source": {
+          "kind": "owner-intake",
+          "authority": "owner-report"
+        },
+        "confidence": "reported"
+      },
+      "provisionedAt": "2026-12-13T12:18:13-06:00",
+      "provision": {
+        "directory": "/Users/billdonner/sums",
+        "githubUrl": "https://github.com/billdonner/sums",
         "masterIndexRegistered": true
       }
     }

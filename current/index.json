@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T21:20:00-06:00",
+  "generatedAt": "2026-12-13T12:18:12-06:00",
   "scope": {
     "dateLabel": "Wednesday, September 2, 2026",
     "defaultSort": "most-recently-modified",
@@ -2616,6 +2616,66 @@
         "2026-12-01: added to MasterIndex. Owner's statement: everything is password protected, each user has a different password distributed by Adrian, and the app is expected to remain in TestFlight permanently.",
         "2026-12-01: private GitHub repository created and all 30 commits pushed; before that the history existed only on this Mac. The Mac still has no Time Machine destination."
       ]
+    },
+    {
+      "id": "voicekit-project",
+      "name": "VoiceKit",
+      "kind": "package",
+      "status": "incubating",
+      "cluster": "Incubator",
+      "repo": "~/voicekit",
+      "bundleId": null,
+      "description": "Shared Swift package for voice-only app modes: on-device speech in, system voice out, audio session rules, turn-taking loop, spoken-number parsing. Used by GoodSums first, then PickleFamilia's Talk mode and possibly DoubleQross; later the CarPlay voice screen.",
+      "dependencies": [],
+      "links": {
+        "github": "https://github.com/billdonner/voicekit"
+      },
+      "release": "Idea captured and repository scaffolded; no release posture selected.",
+      "lastModified": "2026-12-13",
+      "notes": [
+        "Created through MasterIndex Project Intake.",
+        "Choose the initial user/platform and product-line posture.",
+        "Confirm the project kind before its first implementation milestone.",
+        "Keep the GitHub repository private unless its release plan explicitly changes."
+      ],
+      "provenance": {
+        "observedAt": "2026-12-13T12:18:06-06:00",
+        "source": {
+          "kind": "MasterIndex project intake",
+          "authority": "owner-report"
+        },
+        "confidence": "reported"
+      }
+    },
+    {
+      "id": "sums-project",
+      "name": "GoodSums",
+      "kind": "app",
+      "status": "incubating",
+      "cluster": "Incubator",
+      "repo": "~/sums",
+      "bundleId": null,
+      "description": "Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app.",
+      "dependencies": [],
+      "links": {
+        "github": "https://github.com/billdonner/sums"
+      },
+      "release": "Idea captured and repository scaffolded; no release posture selected.",
+      "lastModified": "2026-12-13",
+      "notes": [
+        "Created through MasterIndex Project Intake.",
+        "Choose the initial user/platform and product-line posture.",
+        "Confirm the project kind before its first implementation milestone.",
+        "Keep the GitHub repository private unless its release plan explicitly changes."
+      ],
+      "provenance": {
+        "observedAt": "2026-12-13T12:18:12-06:00",
+        "source": {
+          "kind": "MasterIndex project intake",
+          "authority": "owner-report"
+        },
+        "confidence": "reported"
+      }
     }
   ],
   "collaborators": [
@@ -3238,6 +3298,20 @@
       "last2026Commit": "2026-12-03",
       "kind": "app",
       "role": "CameraStream iOS and Android apps, the Swift ingest server, and the CSTR protocol with its Swift and Kotlin codecs and conformance vectors. Private GitHub repository."
+    },
+    {
+      "repo": "~/voicekit",
+      "branch": "main",
+      "last2026Commit": "2026-12-13",
+      "kind": "package/incubator",
+      "role": "Shared Swift package for voice-only app modes: on-device speech in, system voice out, audio session rules, turn-taking loop, spoken-number parsing. Used by GoodSums first, then PickleFamilia's Talk mode and possibly DoubleQross; later the CarPlay voice screen."
+    },
+    {
+      "repo": "~/sums",
+      "branch": "main",
+      "last2026Commit": "2026-12-13",
+      "kind": "app/incubator",
+      "role": "Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app."
     }
   ],
   "gaps": [

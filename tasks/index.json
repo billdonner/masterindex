@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T17:19:28-06:00",
+  "generatedAt": "2026-12-13T12:18:12-06:00",
   "schemaVersion": "1.0",
   "description": "Recurring and agentic task registry for MasterIndex entities.",
   "defaultExecutionAssumptions": {
@@ -469,6 +469,44 @@
         "expectedInputs": [
           "intake/index.json",
           "~/mahjong-for-men"
+        ],
+        "expectedOutputs": [
+          "Updated MasterIndex entity facts or an explicit decision/gap"
+        ]
+      }
+    ],
+    "voicekit-project": [
+      {
+        "taskId": "voicekit-project-intent-review",
+        "name": "VoiceKit intent review",
+        "status": "active",
+        "cadence": {
+          "kind": "rrule",
+          "value": "FREQ=WEEKLY;INTERVAL=1"
+        },
+        "purpose": "Review the project purpose, platform, product line, and next evidence before committing implementation scope.",
+        "expectedInputs": [
+          "intake/index.json",
+          "~/voicekit"
+        ],
+        "expectedOutputs": [
+          "Updated MasterIndex entity facts or an explicit decision/gap"
+        ]
+      }
+    ],
+    "sums-project": [
+      {
+        "taskId": "sums-project-intent-review",
+        "name": "GoodSums intent review",
+        "status": "active",
+        "cadence": {
+          "kind": "rrule",
+          "value": "FREQ=WEEKLY;INTERVAL=1"
+        },
+        "purpose": "Review the project purpose, platform, product line, and next evidence before committing implementation scope.",
+        "expectedInputs": [
+          "intake/index.json",
+          "~/sums"
         ],
         "expectedOutputs": [
           "Updated MasterIndex entity facts or an explicit decision/gap"

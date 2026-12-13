@@ -1,4 +1,12 @@
 
+## Project Intake — 2026-12-13
+
+- **GoodSums** (`sums-project`) entered the Incubator through the owner intake. Purpose: Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app. Repository: `~/sums`. It is an idea-stage scaffold, not a release commitment.
+
+## Project Intake — 2026-12-13
+
+- **VoiceKit** (`voicekit-project`) entered the Incubator through the owner intake. Purpose: Shared Swift package for voice-only app modes: on-device speech in, system voice out, audio session rules, turn-taking loop, spoken-number parsing. Used by GoodSums first, then PickleFamilia's Talk mode and possibly DoubleQross; later the CarPlay voice screen. Repository: `~/voicekit`. It is an idea-stage scaffold, not a release commitment.
+
 ## Project Intake — 2026-11-15
 
 - **Mahjong for Men** (`mahjong-for-men-project`) entered the Incubator through the owner intake. Purpose: A Mahjong tutorial with a male slant. Probably an iPhone app, maybe a Mac app too, and maybe an Android app later. Repository: `~/mahjong-for-men`. It is an idea-stage scaffold, not a release commitment.
