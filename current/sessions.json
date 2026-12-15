@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T19:58:30-0600",
+  "generatedAt": "2026-12-14T21:09:52-0600",
   "host": "Mac",
   "sessions": [
     {
@@ -46,6 +46,11 @@
       "entityId": "screenker-asc-app",
       "agent": "claude",
       "name": "✅✅SCREENKER✅✅"
+    },
+    {
+      "entityId": "sums-project",
+      "agent": "claude",
+      "name": "sums-97"
     },
     {
       "entityId": "systrix",
