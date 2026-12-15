@@ -2472,7 +2472,7 @@
       "kind": "service",
       "cluster": "Infrastructure",
       "status": "development",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-14",
       "repo": "~/systrix",
       "bundleId": null,
       "release": "Core hosted on Fly since 2026-11-16, inside the bd-flywall machine (reached at https://bd-flywall.fly.dev/systrix behind flywall's password), with its database on that app's 1 GB volume systrix_data since 2026-11-18. ~/Applications/Systrix.app on the Mac reads it. Nothing runs continuously on the Mac.",
@@ -2494,7 +2494,8 @@
         "2026-11-15 (owner): App Feedback and the other terminal monitors may later be integrated here or into a combined monitor. flywall (the Fly Infrastructure Desk at ~/flywall; see the flywall entity) is kept separate for now.",
         "Local prototype per README: SQLite registry and observation storage, collector leases, loopback-only Core API, YAML dashboard decoder/validator; optional live Fly Machine collector via FLY_API_TOKEN.",
         "2026-12-02: Databases dashboard is live. A login-only role `systrix_reader` (member of pg_monitor, no table access) exists on bd-postgres, bd-grubber-db and bd-collective-db; their addresses are the secret SYSTRIX_POSTGRES_TARGETS on bd-flywall. The Mac app has an icon (Deploy/make-icon.swift). Failed pushes are judged on today's count.",
-        "2026-12-02: Databases dashboard now reads two servers (bd-postgres, bd-collective-db); the bd-grubber-db target was removed when Grubber's database moved into bd-postgres."
+        "2026-12-02: Databases dashboard now reads two servers (bd-postgres, bd-collective-db); the bd-grubber-db target was removed when Grubber's database moved into bd-postgres.",
+        "2026-12-14 observed: five dashboards live on the hosted Core (PickleFamilia Engine operations, Fly fleet, Card Engine, App Feedback, Databases). Databases reads bd-postgres and bd-collective-db; the newer server bd-scrapers-db is not read (no systrix_reader role there). Fly fleet treats an app silent on the private network as healthy while Fly's own check passes (Pfolio and Grubber listen on IPv4 only). The Mac app has an icon."
       ]
     },
     {
@@ -2565,7 +2566,7 @@
       "kind": "service",
       "cluster": "Infrastructure",
       "status": "active",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-14",
       "repo": "~/flywall",
       "bundleId": null,
       "release": "Public copy deployed to Fly app bd-flywall on 2026-11-15 (https://bd-flywall.fly.dev, password protected). A local copy also runs on the Mac at port 8765.",
@@ -2585,7 +2586,8 @@
         "2026-11-15 (owner decision): hosted publicly on Fly as bd-flywall, one 512 MB machine in ewr that sleeps when idle. Every request needs a password (HTTP Basic, any user name); the password is in the Mac's Keychain under service flywall-dashboard.",
         "The hosted copy reads Fly with a read-only org token named \"bd-flywall dashboard (read-only)\", stored as the Fly secret FLY_API_TOKEN. It cannot change anything on Fly. To remove the service: fly apps destroy bd-flywall, then revoke that token.",
         "2026-11-15: the Probe monitor section was removed because bd-server-monitor was destroyed. The board never probes apps that sleep when idle, so it does not wake them.",
-        "The website link returns HTTP 401 without the password; that is expected, not an outage."
+        "The website link returns HTTP 401 without the password; that is expected, not an outage.",
+        "2026-12-14: catalog gained bd-scrapers and bd-scrapers-db, and was deployed together with the bd-camerastream entries committed 2026-12-03. Observed the same day: bd-grubber-db (stopped, retired 2026-12-02) and the stopped PostgreSQL 16 machine inside bd-postgres still exist, awaiting deletion by the owner."
       ]
     },
     {
