@@ -1,4 +1,16 @@
 
+## Portfolio refresh — 2026-12-25
+
+Every indexed local repository was compared with the date the index held for it, and every App Store Connect record was re-read through the API. Fly deployments, public links and repositories not cloned on this Mac were not checked.
+
+- **Voice apps are the main new work.** VoiceKit (`~/voicekit`) is now a working package used by three apps: GoodSums (`~/sums`), TriviMatic (`~/qross/chatgame`, newly registered as `trivimatic-app`) and PickleFamilia Companion's PickleTalk. Apple granted the team the CarPlay Voice-Based Conversation entitlement on 2026-12-13, and all three apps have a CarPlay voice screen in development builds.
+- **Two new App Store Connect records:** GoodSums (build 22 in an internal TestFlight group) and TriviMatic (build 33, internal group). Neither is submitted for review.
+- **PickleFamilia Companion** is on sale at iOS 1.0; development is at 1.1 build 471, 30 builds past the newest one uploaded (441).
+- **Local work ahead of the store** also for HOABooklet (build 38 against 27), MURDL 16 (2.4 against 2.2 on sale) and DoubleQross (1.1.1 against 1.1 on sale).
+- **App Store Connect now returns 23 mapped records** (plus one unmatched). Six were added to the map: GoodSums, TriviMatic, NicksPicks, Expunger, PickleFamilia Simulator and Medium Raw. Four earlier ones are no longer returned: SharedSpaceLab, Famster, the legacy PickleFamilia record and Cardz Studio.
+- **Five retired entries point at folders that are gone** from this Mac; each has a bundle in `~/archive/bundles`. LtWatcher's path was corrected to `~/clubwatch-ios`.
+- The gaps list in `index.json` carries the detail under `version-build-drift`, `asc-removed`, `local-path-missing` and `not-checked`, all dated 2026-12-25.
+
 ## Project Intake — 2026-12-13
 
 - **GoodSums** (`sums-project`) entered the Incubator through the owner intake. Purpose: Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app. Repository: `~/sums`. It is an idea-stage scaffold, not a release commitment.

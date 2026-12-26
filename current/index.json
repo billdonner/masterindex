@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:18:12-06:00",
+  "generatedAt": "2026-12-25T18:44:42-06:00",
   "scope": {
     "dateLabel": "Wednesday, September 2, 2026",
     "defaultSort": "most-recently-modified",
@@ -48,8 +48,8 @@
     ]
   },
   "summary": {
-    "ascApps": 22,
-    "mappedAscApps": 21,
+    "ascApps": 24,
+    "mappedAscApps": 23,
     "unmatchedAscApps": 1,
     "activeRepos": 59,
     "clusters": 19,
@@ -308,19 +308,23 @@
         "repo": "~/pfolio-app",
         "repoEvidence": "GitHub repo billdonner/pfolio-app cloned locally on 2026-08-13",
         "localVersion": "1.0.0 (43) local; ASC builds through 42 VALID both platforms, 42 attached to the 1.0 versions. NOT submitted — launching under Steve's LLC from a fresh record (see pfolio-entity plan).",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "43 (2026-08-30)"
       },
       {
         "name": "AmenBeats",
         "bundleId": "com.billdonner.drumbeats",
         "appId": "6778510642",
         "ascStates": [
-          "IOS 1.0 WAITING_FOR_REVIEW"
+          "IOS 1.1 READY_FOR_SALE"
         ],
         "repo": "~/drumbeats",
         "repoEvidence": "Local checkout and pushed main verified 2026-09-16",
         "localVersion": "1.0 (17); build 17 VALID, internal IN_BETA_TESTING, submitted for App Store review 2026-09-16 21:07 UTC and WAITING_FOR_REVIEW.",
-        "ascVerified": "2026-09-21"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "19 (2026-09-30)"
       },
       {
         "name": "Oenora",
@@ -333,7 +337,9 @@
         "repo": "~/oenora",
         "repoEvidence": "Origin main project.yml verified 2026-08-14: iOS bundle com.billdonner.oenora and native Developer ID macOS bundle com.billdonner.oenora.mac",
         "localVersion": "iOS 1.0 (7) beta-APPROVED for external Founders Beta (sealed-case tracking); macOS 1.0 (2) uploaded to the shared ASC record via Mac App Store signing and submitted to TestFlight for Mac (universal purchase, supersedes the Developer ID channel per amended ADR-007)",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "30 (2026-09-03)"
       },
       {
         "name": "SharedSpaceLab",
@@ -345,7 +351,9 @@
         ],
         "repo": "github:billdonner/sharedspacelab",
         "repoEvidence": "Local clone at ~/Documents/Codex/Experiments/SharedSpaceLab and PRODUCT_BUNDLE_IDENTIFIER in project.yml verified 2026-08-14",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-09-05",
+        "presentInAsc": false,
+        "ascNote": "Not returned by the App Store Connect API on 2026-12-25; the states above are as last verified 2026-09-05."
       },
       {
         "name": "Grubber Desk",
@@ -358,7 +366,9 @@
         "repo": "~/grubber-app",
         "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in project.yml, verified 2026-08-13",
         "localVersion": "1.0 (iOS 20, macOS 21) at 2026-08-13; ASC iOS build 23 VALID 2026-08-29; store name renamed SentiPods -> Grubber Desk",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "23 (2026-08-29)"
       },
       {
         "name": "Screenker",
@@ -370,7 +380,9 @@
         "repo": "github:billdonner/screenker",
         "repoEvidence": "GitHub repo, not cloned on this machine as of 2026-08-13",
         "localVersion": "1.0.0 (44); ASC build 44 VALID",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "50 (2026-11-16)"
       },
       {
         "name": "workin On",
@@ -381,19 +393,22 @@
         ],
         "repo": "~/workinon",
         "localVersion": "1.0 (68) local on feat/github-tabs; cloud builds 1.0 (1..3) VALID, build 1 attached to the 1.0 version, build 3 in F&F beta",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "9 (2026-09-07)"
       },
       {
         "name": "100 Burfords",
         "bundleId": "com.billdonner.burfords",
         "appId": "6766107636",
         "ascStates": [
-          "IOS 1.3 PREPARE_FOR_SUBMISSION",
-          "IOS 1.0 READY_FOR_SALE"
+          "IOS 1.3 READY_FOR_SALE"
         ],
         "repo": "~/100Burfords",
         "localVersion": "1.3 (21)",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "7 (2026-09-08)"
       },
       {
         "name": "Zerver Monitor",
@@ -405,7 +420,9 @@
         "repo": "~/server-monitor-ios",
         "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in project.yml, verified 2026-08-13",
         "localVersion": "1.0 (5); ASC build 5 VALID",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "5 (2026-08-07)"
       },
       {
         "name": "Famster",
@@ -416,7 +433,9 @@
         ],
         "repo": "~/famster-ios",
         "localVersion": "1.0.0 (3)",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-09-05",
+        "presentInAsc": false,
+        "ascNote": "Not returned by the App Store Connect API on 2026-12-25; the states above are as last verified 2026-09-05."
       },
       {
         "name": "Nagz",
@@ -427,18 +446,22 @@
         ],
         "repo": "~/nagz-ios",
         "localVersion": "1.4.0 (359)",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "359 (2026-04-12)"
       },
       {
         "name": "DoubleQross",
         "bundleId": "com.qross.app",
         "appId": "6759799988",
         "ascStates": [
-          "IOS 1.0 READY_FOR_DISTRIBUTION"
+          "IOS 1.1 READY_FOR_SALE"
         ],
         "repo": "~/qross",
         "localVersion": "1.0 (415) approved and READY_FOR_DISTRIBUTION; available on the public App Store",
-        "ascVerified": "2026-09-23"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "431 (2026-12-02)"
       },
       {
         "name": "LtWatcher",
@@ -449,7 +472,9 @@
         ],
         "repo": "~/clubwatch",
         "localVersion": "retired at 0.1.0 (4); GitHub repository archived 2026-08-14",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "2 (2026-04-29)"
       },
       {
         "name": "PickleFamilia",
@@ -462,20 +487,24 @@
         "repo": "github:billdonner/picklefamilia-ios",
         "repoEvidence": "GitHub repo, not cloned on this machine as of 2026-08-13",
         "localVersion": "1.0 (2); ASC build 2 VALID",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-09-05",
+        "presentInAsc": false,
+        "ascNote": "Not returned by the App Store Connect API on 2026-12-25; the states above are as last verified 2026-09-05."
       },
       {
         "name": "HOABooklet",
         "bundleId": "com.hoabooklet.app",
         "appId": "6806080022",
         "ascStates": [
-          "MAC_OS 1.0 PREPARE_FOR_SUBMISSION",
-          "IOS 1.0 PREPARE_FOR_SUBMISSION"
+          "MAC_OS 1.0.1 READY_FOR_SALE",
+          "IOS 1.0.1 READY_FOR_SALE"
         ],
         "repo": "~/hoabooklet",
         "localVersion": "1.0 (18) in project.yml; new ASC record 6806080022 (created 2026-08-27 after the HOABooklet rename) has no builds yet; old record 6785245339 is deleted",
         "repoEvidence": "project.yml CURRENT_PROJECT_VERSION 18; RELEASE.md commit bd27e30 records the new record; verified 2026-09-05",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "27 (2026-10-18)"
       },
       {
         "name": "KinFlash Family",
@@ -487,18 +516,22 @@
         ],
         "repo": "~/kinflash",
         "localVersion": "ASC iOS 1.0.1 build 28 VALID (2026-09-01); stray macOS 1.0 version has the pre-split macOS builds",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "28 (2026-09-01)"
       },
       {
-        "name": "PickledBalls",
+        "name": "PickleFamilia Companion",
         "bundleId": "com.pickledballs.app",
         "appId": "6762310890",
         "ascStates": [
-          "IOS 1.0 PREPARE_FOR_SUBMISSION"
+          "IOS 1.0 READY_FOR_SALE"
         ],
         "repo": "~/pickledballs",
         "localVersion": "active 1.x line in docs",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "441 (2026-11-25)"
       },
       {
         "name": "123 Words",
@@ -506,13 +539,13 @@
         "appId": "6766975041",
         "ascStates": [
           "IOS 1.12 PREPARE_FOR_SUBMISSION",
-          "IOS 1.11 READY_FOR_SALE",
-          "IOS 1.1 READY_FOR_SALE",
-          "IOS 1.0 READY_FOR_SALE"
+          "IOS 1.11 READY_FOR_SALE"
         ],
         "repo": "github:billdonner/123words",
         "localVersion": "1.12 (59); ASC build 59 VALID",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "59 (2026-08-13)"
       },
       {
         "name": "Cardz Studio",
@@ -523,7 +556,9 @@
         ],
         "repo": "~/cardz-studio-ios",
         "localVersion": "1.0 (10)",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-09-05",
+        "presentInAsc": false,
+        "ascNote": "Not returned by the App Store Connect API on 2026-12-25; the states above are as last verified 2026-09-05."
       },
       {
         "name": "KinFlash Studio",
@@ -535,21 +570,101 @@
         "repo": "~/kinflash",
         "repoEvidence": "ASC record confirmed by live API 2026-09-05",
         "localVersion": "ASC macOS 1.0.1 builds 3 (2026-08-30) and 6 (2026-09-01) VALID via Xcode Cloud",
-        "ascVerified": "2026-09-05"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "6 (2026-09-01)"
       },
       {
         "name": "MURDL 16",
         "bundleId": "com.billdonner.murdl27",
         "appId": "6809919090",
         "ascStates": [
-          "MAC_OS 2.1 READY_FOR_SALE",
-          "IOS 2.2 READY_FOR_DISTRIBUTION",
-          "MAC_OS 2.2 PREPARE_FOR_SUBMISSION"
+          "MAC_OS 2.2 READY_FOR_SALE",
+          "IOS 2.2 READY_FOR_SALE"
         ],
         "repo": "~/Murdl27",
         "repoEvidence": "GitHub repo billdonner/murdl27 created 2026-09-03 from ~/Murdl27",
         "localVersion": "2.2 (12) iOS released and READY_FOR_DISTRIBUTION; Mac 2.2 has no build",
-        "ascVerified": "2026-09-23"
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "15 (2026-10-25)"
+      },
+      {
+        "name": "PickleFamilia Simulator",
+        "bundleId": "com.billdonner.collectiveconsole",
+        "appId": "6814978433",
+        "ascStates": [
+          "MAC_OS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/collective-console",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "17 (2026-09-22)"
+      },
+      {
+        "name": "GoodSums",
+        "bundleId": "com.billdonner.goodsums",
+        "appId": "6847431745",
+        "ascStates": [
+          "IOS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/sums",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "22 (2026-12-15)"
+      },
+      {
+        "name": "NicksPicks",
+        "bundleId": "com.billdonner.nickspicks",
+        "appId": "6836564705",
+        "ascStates": [
+          "MAC_OS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/nickspicks",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "25 (2026-12-02)"
+      },
+      {
+        "name": "Expunger",
+        "bundleId": "com.expunger.app",
+        "appId": "6823817037",
+        "ascStates": [
+          "MAC_OS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/expunger",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true
+      },
+      {
+        "name": "Medium Raw",
+        "bundleId": "com.getadology.adosocial.preview",
+        "appId": "6822978492",
+        "ascStates": [
+          "IOS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/adosocial",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "16 (2026-10-28)"
+      },
+      {
+        "name": "TriviMatic",
+        "bundleId": "com.qross.chatgame.apple",
+        "appId": "6849674710",
+        "ascStates": [
+          "IOS 1.0 PREPARE_FOR_SUBMISSION"
+        ],
+        "repo": "~/qross/chatgame",
+        "repoEvidence": "PRODUCT_BUNDLE_IDENTIFIER in the repo's project.yml, 2026-12-25",
+        "ascVerified": "2026-12-25",
+        "presentInAsc": true,
+        "latestUploadedBuild": "33 (2026-12-19)"
       }
     ],
     "unmatched": [
@@ -830,12 +945,42 @@
   ],
   "entities": [
     {
+      "id": "trivimatic-app",
+      "name": "TriviMatic",
+      "kind": "app",
+      "cluster": "Qross",
+      "status": "testflight-internal",
+      "lastModified": "2026-12-22",
+      "repo": "~/qross/chatgame",
+      "bundleId": "com.qross.chatgame.apple",
+      "release": "TestFlight internal only: build 33 (2026-12-19) is VALID in App Store Connect (app 6849674710, iOS 1.0 PREPARE_FOR_SUBMISSION), for the internal group trivimatic-team. Development is at build 46 or later on the owner's phone, on VoiceKit's audio engine; the repo's README says TestFlight still has build 33 on the old engine. Not submitted for review.",
+      "description": "Trivia played entirely by voice from the DoubleQross question library (200,000 questions, 79 topics), for the car and for a speaker at home: the host asks, hears the answer with Apple's on-device recogniser and keeps score, for one player or several taking turns. Began as three prototypes in ~/qross/chatgame (branch chatgame-voice-prototypes) comparing ways of hearing; the Claude and Whisper variants were dropped (2026-12-15 and 2026-12-19) and the Apple one became the product. Requires iOS 27.",
+      "dependencies": [
+        "voicekit",
+        "qross-data"
+      ],
+      "links": {
+        "github": "https://github.com/billdonner/qross"
+      },
+      "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): registered here for the first time. Apple granted the team the CarPlay Voice-Based Conversation entitlement on 2026-12-13; it was added to the app and switched on for its identifier on 2026-12-17, and CarPlay and lock-screen handlers exist from build 35. It lives on a branch of the qross repo, not in a repo of its own."
+      ],
+      "provenance": {
+        "observedAt": "2026-12-25",
+        "source": {
+          "kind": "local git and App Store Connect API",
+          "authority": "observed"
+        },
+        "confidence": "observed"
+      }
+    },
+    {
       "id": "camera-stream",
       "name": "CameraStream",
       "kind": "app",
       "cluster": "Standalone",
       "status": "development",
-      "lastModified": "2026-12-05",
+      "lastModified": "2026-12-10",
       "repo": "~/camera-stream",
       "bundleId": "com.billdonner.camerastream",
       "release": "Not released to any store. Debug builds on the owner's devices: iOS build 28 on an iPad Pro, 24 on an iPhone SE, an iPhone 18 Pro Max and an iPad Air, Android build 9 (one Galaxy S20). The ingest server has been on Fly as bd-camerastream since 2026-12-03.",
@@ -849,6 +994,7 @@
         "github": "https://github.com/billdonner/camera-stream"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 15 commits since 2026-12-05, last 2026-12-10: a Mac monitor for up to four cameras with an in-app MCP server on 127.0.0.1:9960, pairing by QR code, camera names and rotation, and load tests of the hosted server (79 simulated cameras on one dedicated machine; delay at 80 cameras is the server's). No App Store Connect record exists.",
         "2026-12-03: stages P0 (protocol, frozen 2026-12-02), P1 (iOS to iOS on the LAN), P2 (server recording and dual path, local network only) and P3 (Android; all four camera/monitor pairings, Android to Android shown with an emulator because there is one Android phone) are built and measured; reports are docs/p0-report.md to docs/p3-report.md in the repo. The owner accepted P3 on 2026-12-03. P4 (fault injection and endurance): every gate item was run once that day (docs/p4-report.md) and awaits the owner's acceptance; two server faults were found and fixed; open findings are an iPhone SE reaching thermal state 'serious' after 45 minutes and no usable battery figure.",
         "2026-12-03: the ingest server was deployed to Fly by the owner as bd-camerastream (region ewr, one shared-cpu-1x machine, 10 GB volume cstr_data, dedicated IPv4): raw TCP on 9801 (upload) and 9802 (status) with the server's own TLS 1.3; phones pin its self-signed certificate. Checked that day: an iPhone SE uploaded 131 s over the internet with no gap. Retention (keep the last 8 hours, about 7 GB for one camera) was built later that day and takes effect on the hosted server only when it is redeployed; until then nothing is deleted there. Deploy with scripts/deploy-server.sh in the repo. The GitHub repository is private.",
         "2026-12-03: camera zoom added, from the camera or from a monitor (CSTR camera-control messages, sent only to peers that advertise the capability). Checked between two iPhones and a Galaxy S20 in four combinations; the owner tried it by hand the same day and reported it works well.",
@@ -888,7 +1034,7 @@
       "kind": "app",
       "cluster": "Adology",
       "status": "testflight-internal",
-      "lastModified": "2026-10-14",
+      "lastModified": "2026-10-23",
       "repo": "~/adosocial",
       "bundleId": "com.getadology.adosocial.preview",
       "release": "0.1.0 (3) internal IN_BETA_TESTING (ASC app 6822978492 'AdSocial'); group 'AdoSocial Team' = Bill + James",
@@ -901,6 +1047,7 @@
         "appStoreConnect": "https://appstoreconnect.apple.com/apps/6822978492"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 27 commits since 2026-10-14, last 2026-10-23; 0.2.0 (14) in the repo. The App Store Connect record is named Medium Raw (iOS 1.0 PREPARE_FOR_SUBMISSION); newest uploaded build is 16 (2026-10-28), two ahead of this checkout, so the local clone is behind the upstream repo.",
         "2026-10-14: ADR-002 (four canvases compact/tall/wide/spread, Duo = linked two-page Spread, design gate, AdoDesign/AdoCore packages) and ADR-003 (direct sources; deferred) merged. Built with Xcode 27.1 RC (/Applications/Xcode 2.app), min iOS 27.0. Builds 2 (package split) and 3 (Canvas/Spread) on TestFlight. scripts/shots.sh captures all four canvases (Duo needs the unfolded 'iPhone Duo (experiment)' sim, inner display LCD-1). Screenker MCP via committed .mcp.json + SCREENKER_TOKEN. Open: chunk C #9 token lint, chunk D #10 visual direction; James not yet added to Screenker TestFlight group (API add blocked by permission classifier; do it in ASC).",
         "2026-10-14: Chunked workflow live (PR #4): idea → breakdown → Bill applies `ready` → one ≤400-line PR with Closes #N → Bill merges; pr-guard is a required check (verified fail on missing link, pass when restored).",
         "2026-10-14: Build 1 uploaded via scripts/release-testflight.sh (delivery 41e9b9b5-7097-4e7f-a5b1-8a90ec1d9add), cloud-managed distribution signing; VALID and internal IN_BETA_TESTING; What to Test read back. James's existing ASC user jamesdonner@gmail.com given DEVELOPER + provisioning, visible app limited to AdSocial. ASC name is 'AdSocial' while CFBundleDisplayName is 'AdoSocial'.",
@@ -913,10 +1060,10 @@
       "kind": "app",
       "cluster": "HOABooklet",
       "status": "ready-for-distribution",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-20",
       "repo": "~/hoabooklet",
       "bundleId": "com.hoabooklet.app",
-      "release": "iOS and macOS 1.0.1 are Ready for Distribution and live on the public App Store (public listing shows 1.0.1 released 2026-10-19; App Store Connect screenshot from owner 2026-11-15 shows both platforms Ready for Distribution). Earlier: ASC record 6806080022 (new, created 2026-08-27 for the HOABooklet rename; old record 6785245339 deleted): iOS + macOS 1.0 PREPARE_FOR_SUBMISSION, no builds uploaded yet; project.yml 1.0 (18); repo cloned at ~/hoabooklet",
+      "release": "1.0.1 is READY_FOR_SALE on macOS and iOS (ASC API, 2026-12-25). Development is at build 38 (2026-12-20); newest build in App Store Connect is 27.",
       "description": "Document-based macOS (flagship authoring) + iOS (companion) directory-book app: maintains member/resident rosters and generates print-ready saddle-stitch booklet PDFs, a web view, and Word export from one source of truth. A .hoabooklet package = SQLite (GRDB) + lossless photos + frozen editions, synced via iCloud Documents.",
       "dependencies": [],
       "links": {
@@ -931,6 +1078,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 15 commits since 2026-11-15; project.yml 1.0.1 (38), last commit 2026-12-20: per-book print styles, cover title styles, units with no entry in the by-unit index, a back-cover photo grid, Word export that follows the printed booklet. ASC shows 1.0.1 READY_FOR_SALE on macOS and iOS; newest uploaded build is 27 (2026-10-18), so builds 28 to 38 are not uploaded.",
         "2026-11-15: status corrected from asc-mapped to ready-for-distribution. Observed on the public App Store (1.0.1, released 2026-10-19) and in the owner's App Store Connect screenshot.",
         "2026-09-05: ASC identity CHANGED with the rename after all - the old bookmaker/Mallinbook record 6785245339 returns 404 and a fresh record 6806080022 (SKU hoa001) carries iOS and macOS 1.0 with zero builds. hoabooklet RELEASE.md commit bd27e30 records the new record and the URLs set on it. Build 18 from the old record did not carry over; the next upload is the first on the new record.",
         "GitHub project.yml and ASC both identify build 18 as current; the prior build 13/14 inventory was stale.",
@@ -949,17 +1097,18 @@
       "name": "PickleFamilia Companion",
       "kind": "app",
       "cluster": "PickleFamilia",
-      "status": "asc-mapped",
-      "lastModified": "2026-10-29",
+      "status": "ready-for-sale",
+      "lastModified": "2026-12-24",
       "repo": "~/pickledballs",
       "bundleId": "com.pickledballs.app",
-      "release": "Build 421 uploaded 2026-10-29 (VALID) and attached to ASC iOS 1.0 (PREPARE_FOR_SUBMISSION). Content rights set and review notes updated 2026-10-24; review sign-in (Sam, Morning Dinkers) verified on prod 2026-10-29. Remaining before submit: App Privacy questionnaire (ASC web UI), then Submit for Review.",
+      "release": "iOS 1.0 is READY_FOR_SALE on the App Store (ASC API, 2026-12-25). Development is at 1.1 build 471 (2026-12-24) with PickleTalk and a CarPlay voice screen; the newest build uploaded to App Store Connect is 441 (2026-11-25). No 1.1 version record exists in ASC yet.",
       "description": "PickleFamilia Companion (repo pickledballs): the court app of the PickleFamilia family by 1041Soft — rounds, matchups, scores, nearby live play — and, signed in by a texted code, the member's window on their club: their week, availability, and the club's pages from collective-engine.",
       "dependencies": [
         "CourtScheduler",
-        "PickleFortunesKit",
         "PeerLink",
-        "picklefamilia-core"
+        "PickleFortunesKit",
+        "picklefamilia-core",
+        "voicekit"
       ],
       "links": {
         "website": "https://1041soft.com/pickledballs/",
@@ -974,6 +1123,7 @@
         "appStoreSource": "ASC API: version 1.0 READY_FOR_SALE, 2026-11-06"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 69 commits since 2026-10-29; project.yml is at 1.1 (471), last commit 2026-12-24. App Store Connect shows iOS 1.0 READY_FOR_SALE and its newest uploaded build is 441 (2026-11-25), so builds 442 to 471 are local or device builds. Talk, renamed PickleTalk on 2026-12-22, is the spoken way to reach the club, built on VoiceKit. Apple granted the team the CarPlay Voice-Based Conversation entitlement on 2026-12-13; it is in the app and switched on for com.pickledballs.app (2026-12-17), and a CarPlay voice screen driving the same Talk was built 2026-12-18 (build 456). The bundled Life Time schedule files were removed (build 454).",
         "2026-09-14: the core (models, scheduler adapters, member Collective, live-play wire format, handoff, parsers; 13 files + 17 test files) moved to ~/picklefamilia-core; this target compiles the sources in. Branch picklefamilia merged to main. Three UI tests fail on main from the branch's Home redesign (roster tile, Settings Roster row, screenshot harness); pre-existing.",
         "2026-09-13: renamed PickleFamilia Companion (ADR-009 in collective-engine). Branch picklefamilia merged to main: the member app (sign in by texted code, week, availability, club pages, calendar) over collective-engine via the local package ../collective-engine/CollectiveKit. nagzerver dependency dropped from the index; the code path is dormant under organizer focus mode.",
         "2026-09-08: nagzerver dependency is slated for removal (owner decision); nagzerver is reference-only and has been unreachable since 2026-08-18.",
@@ -994,7 +1144,7 @@
       "kind": "app",
       "cluster": "Qross",
       "status": "ready-for-distribution",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-22",
       "repo": "~/qross",
       "bundleId": "com.qross.app",
       "release": "iOS 1.1 is live on the public App Store, free (public App Store listing shows version 1.1, released 2026-11-10; verified 2026-11-15). iOS 1.0 build 415 is approved and Ready for Distribution in App Store Connect (verified 2026-09-23); it is free and downloadable on the public App Store. Earlier TestFlight 1.0 (412) remains VALID; internal and external IN_BETA_TESTING; beta review APPROVED (verified 2026-09-15).",
@@ -1019,6 +1169,7 @@
         "intendedDestination": "IONOS webspace /qross (serves the product site directly; same folder as the catalog downloads)"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 56 commits since 2026-11-15, nearly all in the chatgame subfolder on branch chatgame-voice-prototypes (see trivimatic-app). DoubleQross itself: project.yml 1.1.1 (431); ASC shows iOS 1.1, 1.0.1 and 1.0 READY_FOR_SALE and newest uploaded build 431 (2026-12-02). No 1.1.1 version record is returned by the API.",
         "2026-11-15: public App Store listing shows version 1.1 released 2026-11-10 (observed). Owner states 1.1 includes the in-app purchase for the expanded database and that a multiuser version is in progress (owner-stated, not verified here).",
         "2026-09-23 (verified in App Store Connect and by owner): iOS 1.0 is READY_FOR_DISTRIBUTION and publicly downloadable, free, at the recorded App Store link. The version retains the manual-release preference, but ASC exposes no release action because it has already reached Ready for Distribution.",
         "2026-09-16 local device delivery: modified Release build 412 installed and launched on Titanic without debugger or uninstall. Uncommitted repairs on fix/carol-topic-clarity preserve topic selections through temporary board states/catalog refreshes/tutorial replay/schema upgrades; expose difficulty preference; add live Color/Mono preview, opt-in Original Pastels, and Contact Us/Email Us copy with 1041Soft About credit. Full unit suite 998 executed, 2 existing skips, 0 failures; contact/appearance and original-palette UI checks passed. Question content and ratings unchanged. TestFlight remains the prior published 412; no upload or ASC verification this session. Notes/screens: qross/docs/reviews/feedback-repairs-2026-09-16/README.md.",
@@ -1191,7 +1342,7 @@
       "cluster": "LtWatcher",
       "status": "retired",
       "lastModified": "2026-11-15",
-      "repo": "~/clubwatch",
+      "repo": "~/clubwatch-ios",
       "bundleId": "com.ltwatch.app",
       "release": "Retired 2026-08-14; GitHub repository archived read-only; ASC record retained",
       "description": "iOS app, widget, and notification service extension for club watch summaries.",
@@ -1201,6 +1352,7 @@
         "appStore": null
       },
       "notes": [
+        "2026-12-25: the recorded path ~/clubwatch does not exist on this Mac; ~/clubwatch-ios does. Path corrected.",
         "2026-11-15: its source, with history, now also lives in the clubsync repository at clients/ltwatch-ios, beside the server half of the feature; ~/clubsync/COURT-WATCH.md explains the whole feature and what is worth bringing into PickleFamilia. The owner is keeping the App Store Connect record for now. The archived GitHub repository billdonner/clubwatch is unchanged.",
         "Retired because its Clubsync dependency is not deployed and that capability is deferred until PickledBalls v2.",
         "No current production consumer depends on LtWatcher."
@@ -1290,7 +1442,7 @@
       "kind": "app",
       "cluster": "KinFlash",
       "status": "release-planned",
-      "lastModified": "2026-09-05",
+      "lastModified": "2026-09-08",
       "repo": "~/kinflash",
       "bundleId": "com.billdonner.kinflashstudio",
       "productLine": "1041soft-commercial",
@@ -1307,6 +1459,7 @@
         "portfolioPage": "https://billdonner.com/apps/kinflash/"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 7 commits since 2026-09-05, last 2026-09-08; nothing since. ASC unchanged: KinFlash Studio macOS 1.0 and KinFlash Family 1.0 PREPARE_FOR_SUBMISSION.",
         "Bundle identity comes from xcconfig.",
         "Targets iOS 26 and uses the on-device Foundation Models API.",
         "No verified public website or App Store product page is available yet.",
@@ -1390,7 +1543,7 @@
       "kind": "app",
       "cluster": "Oenora",
       "status": "ready-for-sale",
-      "lastModified": "2026-09-14",
+      "lastModified": "2026-09-07",
       "repo": "~/100Burfords",
       "bundleId": "com.billdonner.burfords",
       "release": "iOS 1.0 READY_FOR_DISTRIBUTION; 1.3 in Prepare for Submission with Xcode Cloud build 7 attached (CloudKit catalog + week 118); local project.yml at 1.3 (22)",
@@ -1408,6 +1561,7 @@
         "privacyPolicy": "https://1041soft.com/100burfords/privacy.html"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): ASC shows iOS 1.3 and 1.0 READY_FOR_SALE; newest uploaded build 7 (2026-09-08).",
         "2026-09-04: owner pulled the Re-Caption feature after the cartoonist saw a shared remix export. Feature removed from source (build 20), all 1.2 builds carrying it expired in TestFlight, feature-bearing 1.1 builds detached from the external group. Release re-targeted to 1.3 pending further small adjustments.",
         "2026-09-03: catalog extended to week 117 (17 new West Side Rag cartoons through 2026-08-30, 515 comments; week 115 has 96 of 112). Launch screen shows 'Now running for N weeks' from the catalog. Print critic pass over 118 exported Letter PDFs found and fixed a black frame on the Fan Club card render. Xcode Cloud product created (ciProduct a6fb8847…, workflow C6D6A4EE… manual ARCHIVE, App Store eligible, pinned Xcode 26.6); first cloud run started as the App-Store-safe archive lane. Owner: do not submit for review until told.",
         "Strong signal of finished packaging relative to the rest of the portfolio.",
@@ -1736,6 +1890,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): ASC shows iOS 1.12 PREPARE_FOR_SUBMISSION above 1.11, 1.1 and 1.0 READY_FOR_SALE; newest uploaded build 59 (2026-08-13).",
         "GitHub source is aligned to the open ASC 1.12 train at build 59; the initial 1.11 upload was rejected because that train is closed, then the corrected 1.12 upload succeeded.",
         "2026-09-14: Public app portfolio now routes through 1041Soft; BillDonner.com retains descriptions with company links. App Store Connect metadata and current release state were not changed or queried by this website update."
       ]
@@ -1746,7 +1901,7 @@
       "kind": "app",
       "cluster": "Standalone",
       "status": "asc-mapped",
-      "lastModified": "2026-09-14",
+      "lastModified": "2026-10-14",
       "repo": "~/pfolio-app",
       "bundleId": "com.pfolio.app",
       "release": "ASC iOS + macOS 1.0 PREPARE_FOR_SUBMISSION; source and both VALID ASC builds aligned at 35",
@@ -1765,6 +1920,7 @@
         "portfolioPage": "https://billdonner.com/apps/pfolio/"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 14 commits since 2026-09-14, last 2026-10-14, on branch feat/onboarding: an onboarding intro with a sample portfolio and tour, a Needs Review classification tab, and notes from three sessions with Steve including an efficient-frontier prototype. ASC unchanged: 1.0 PREPARE_FOR_SUBMISSION on both platforms, newest build 43 (2026-08-30).",
         "Published to IONOS on 2026-08-14: /apps/pfoliolio is live and /apps/oliopfolio serves a canonical redirect to it.",
         "The published files match the generated MasterIndex artifacts by SHA-1.",
         "2026-09-14: Public app portfolio now routes through 1041Soft; BillDonner.com retains descriptions with company links. App Store Connect metadata and current release state were not changed or queried by this website update."
@@ -1811,7 +1967,7 @@
       "kind": "app",
       "cluster": "Standalone",
       "status": "asc-mapped",
-      "lastModified": "2026-09-14",
+      "lastModified": "2026-10-11",
       "repo": "~/oenora",
       "bundleId": "com.billdonner.oenora",
       "release": "ASC app 6799520155: builds unified at 17 on BOTH platforms, uploaded and VALID 2026-08-30 (superseding same-day iOS 16 / macOS 15; earlier: iOS 1,3-10, macOS 2-7) These builds add the merchant marketplace channel (multi-merchant catalogs, buyer interest, shopkeeper mode with publish/check-interest, shop branding), full iPad feature parity incl. rear-label capture depth and onboarding, Finder-style cellar sorting, richer interest History, fill-in-the-blank research composer, in-app Mac MCP automation server (ADR-010, port 9850), and server-metered AI spend tracking (/v1/spend, Settings > AI Spending). Universal purchase (ADR-007); Founders Beta public link live. Xcode Cloud lane documented and repo-ready (ci_post_clone.sh); workflows pending one GUI step.",
@@ -1831,6 +1987,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): One commit since 2026-09-14 (a device note, 2026-10-11). ASC unchanged: 1.0 PREPARE_FOR_SUBMISSION on both platforms, build 30.",
         "2026-09-08: the two stray local Server/server.py instances (ports 9856 and 9899, the latter squatting on lifetime_monitor's range) were stopped by owner decision.",
         "Age rating remains unset because alcohol references are core subject matter.",
         "Initial commit f634ccf (2026-08-08) contains the offline capture spike, shared domain package, tests, decision records, and product specification.",
@@ -1888,6 +2045,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): ASC now shows iOS 1.1 READY_FOR_SALE as well as 1.0; newest uploaded build 19 (2026-09-30). No commits since the recorded date.",
         "2026-08-27: iOS 1.0 (build 14) SUBMITTED and Waiting for Review (submission id 1a964916-b3e9-4e8b-b1b2-beccaad36747, submitted by bill donner). Free, no IAP, no data collection; age rating 4+ with parentalControls=true; contentRightsDeclaration=DOES_NOT_USE_THIRD_PARTY_CONTENT.",
         "Build 14 contents: parent-configurable Kid mode (curated beats, tempo range, volume ceiling, optional mute/solo), always-on event tape with save/replay shows, Kid mode landscape on all devices with a full-width grid and 4/8/12/16 sizes, welcome screen on every Pro launch. 106 unit + 9 UI tests green.",
         "Owner confirmed on 2026-08-23 that amenbeats belongs on BillDonner.com rather than 1041soft.com.",
@@ -1911,7 +2069,7 @@
       "kind": "app",
       "cluster": "Standalone",
       "status": "asc-mapped",
-      "lastModified": "2026-09-30",
+      "lastModified": "2026-11-16",
       "repo": "~/screenker",
       "bundleId": "com.screenker.app",
       "release": "ASC macOS 1.0 PREPARE_FOR_SUBMISSION; build 44 was previously verified VALID. Source records build 46 as a TestFlight delivery; its current ASC processing state was not verified during this refresh.",
@@ -1929,6 +2087,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 6 commits since 2026-09-30; 1.0.0 (50), last commit 2026-11-16: iPhone Duo publishing through Asset Library placements, reshoot orders that work without an AI session. ASC: macOS 1.0 PREPARE_FOR_SUBMISSION, build 50 uploaded 2026-11-16 VALID.",
         "Current ASC links all return 200.",
         "The repository's newest collateral points at the now-live 1041soft.com site, while ASC still uses the verified billdonner.github.io pages; align the public URLs only after Screenker's product-line assignment is explicit.",
         "Screenker's own six-slot Mac gallery was re-shot, critiqued at 86/100, and republished on 2026-08-10. It clears the general 85 gate but not the 90 commercial target.",
@@ -1998,7 +2157,7 @@
       "kind": "website",
       "cluster": "Standalone",
       "status": "live",
-      "lastModified": "2026-09-20",
+      "lastModified": "2026-12-02",
       "repo": "~/1041soft-site",
       "bundleId": null,
       "productLine": "1041soft-commercial",
@@ -2014,6 +2173,7 @@
         "finance": "mailto:finance@1041soft.com"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 11 commits since 2026-09-20, last 2026-12-02: PickleFamilia Companion announced live (2026-11-06), App Store releases separated from TestFlight work, MURDL challenge page, Screenker product page, a TestFlight entry for NicksPicks.",
         "The apex resolves to GitHub Pages addresses and www is a CNAME to billdonner.github.io.",
         "Canonical app web assets were consolidated here; private app-repository Pages sites were disabled to stop exposing their docs directories.",
         "Only public web assets were migrated; internal plans, ADRs, reviews, and contributor documentation remain in private repositories.",
@@ -2028,7 +2188,7 @@
       "kind": "website",
       "cluster": "Standalone",
       "status": "live",
-      "lastModified": "2026-09-14",
+      "lastModified": "2026-09-30",
       "repo": "~/website",
       "bundleId": null,
       "productLine": "billdonner-free",
@@ -2039,6 +2199,7 @@
         "website": "https://billdonner.com/apps/"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 5 commits since 2026-09-14, last 2026-09-30 (music archive pages and the 1041Soft catalog note); nothing since.",
         "Pfoliolio has a live marketing and support route; the obsolete Oliopfolio path redirects to it.",
         "The previous IONOS catalog was retained under /_archive before publication, and the old LtWatcher directory was moved there.",
         "Historical six-entry catalog and separate domain-based product assignments are superseded by the 2026-09-14 unified portfolio. Retired app exclusions remain unchanged.",
@@ -2052,7 +2213,7 @@
       "kind": "tool",
       "cluster": "Standalone",
       "status": "live",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-11-18",
       "repo": "~/app-feedback",
       "bundleId": null,
       "release": "Moved to this Mac 2026-09-08: repo cloned to ~/app-feedback, com.billdonner.app-feedback-server and -collect loaded in user launchd, dashboard answering at 127.0.0.1:4317, first collection run from this Mac. Owner wants this used as the primary feedback inbox.",
@@ -2063,6 +2224,7 @@
         "github": "https://github.com/billdonner/app-feedback"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 4 commits since 2026-11-15, last 2026-11-18: triage proposes issues and pushes counts to Systrix; triage runs through the Claude Code login instead of an API key.",
         "2026-11-15: a new backup key was created in this Mac's login Keychain (owner does not need the OldM1 key or its old snapshots). A collection run then exited 0 and published a verified encrypted snapshot to iCloud Drive; the LATEST pointer file could not be updated from launchd (Operation not permitted). This supersedes the 2026-09-08 note that the key was pending.",
         "2026-09-08: Brought to front by owner decision. Previously ran only on OldM1. This Mac has no backup key in Keychain (com.billdonner.app-feedback.backup lives on OldM1), so encrypted iCloud snapshots and restore of OldM1 triage state are pending until that key is copied here; newest OldM1 snapshot is 2026-09-04T02:09Z. ~/.local/bin/node symlinked to Homebrew node for the server plist.",
         "The initial 2026-08-14 collection scanned 21 non-retired ASC apps and stored 41 deduplicated items: 36 screenshot submissions and 5 crash reports, with 36 screenshot files preserved and zero API errors.",
@@ -2176,7 +2338,7 @@
       "kind": "service",
       "cluster": "Oenora",
       "status": "live",
-      "lastModified": "2026-08-23",
+      "lastModified": "2026-10-11",
       "repo": "~/oenora",
       "bundleId": null,
       "release": "Fly health endpoint is live at bd-oenora-recognition.fly.dev; the recognition token was rotated and live-verified on 2026-08-14 after correcting the client configuration.",
@@ -2190,6 +2352,7 @@
         "appStore": null
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): The ~/oenora repo's last commit is 2026-10-11 (55 commits since this entry's previous date). The Fly service was not checked in this refresh.",
         "The iOS app sends no images while offline; queued scans survive restart and retry when connectivity returns.",
         "The August 9 device test plan records recognition as live; temporary failures remain retryable and preserve the original images.",
         "2026-08-23: description was OpenAI-only and predated /v1/research (2026-08-17, ADR-008) — corrected. Both OPENAI_API_KEY and ANTHROPIC_API_KEY are set as Fly secrets on this app."
@@ -2227,7 +2390,7 @@
       "kind": "service",
       "cluster": "PickleFamilia",
       "status": "live",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-24",
       "repo": "~/collective-engine",
       "bundleId": null,
       "release": "Live on Fly at bd-collective-engine.fly.dev (v228, 2026-11-08). Deploys from `main`, the one canonical branch since 2026-11-10, when `simulation` was fast-forwarded into it (the remote `simulation` alias goes 2026-11-17). See ~/picklefamilia/docs/MAINTAINING.md.",
@@ -2245,6 +2408,7 @@
         "adminPanelSource": "on main 2026-09-14, deploy pending"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 67 commits since 2026-11-15, last 2026-12-24. Work since then is mostly the admin chat and spoken input: a change said aloud is said back and made only on a yes, a voice harness that replays real recognised speech, the admin's Needs you list (ADR-021), the draft page on the admin home (ADR-022), and a court recorded on an already published week. Deployment state on Fly was not checked in this refresh.",
         "2026-11-15 (owner): renamed from \"Collective Engine\" to \"PickleFamilia Engine\". This is the display name only: the entity id, the repository (~/collective-engine), the Fly app names and the code's module names are unchanged.",
         "2026-09-14: prototype web service — policy gains the club's kind (CourtsMode, Cadence, WeeklyPattern, call point), fixed courts book themselves at week open through a house membership, browser sign-in sets the session cookie, AdminRoutes/AdminPage serve /admin. Sign-up page (/signup, SIGNUP_CODE) and the rolling-cadence call job are next; poker stays record-only until after 2026-09-23.",
         "2026-09-13: ADR-009 — PickleFamilia is the family name over the engine and PickleFamilia Companion; FAMILY_HOST serves the family page. The collective.1041soft.com host was never real (ADR-006).",
@@ -2391,7 +2555,7 @@
       "kind": "app",
       "cluster": "MURDL",
       "status": "ready-for-distribution",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-11-15",
       "repo": "~/Murdl27",
       "bundleId": "com.billdonner.murdl27",
       "productLine": "1041soft-commercial",
@@ -2413,6 +2577,7 @@
         "websiteSource": "1041Soft website migration published 2026-09-14; public portfolio destination, not an ASC metadata verification."
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 3 commits since 2026-11-11, last 2026-11-15: five-player group challenges (multiplayer 2.4), a challenge simulator and a spectator page. project.yml says 2.4; ASC shows 2.2 READY_FOR_SALE on macOS and iOS and newest uploaded build 15 (2026-10-25). No 2.4 version record is returned by the API.",
         "2026-09-23 (verified in App Store Connect and by owner): iOS 2.2 is READY_FOR_DISTRIBUTION and publicly downloadable, free, on the App Store. The existing macOS 2.1 version remains live; macOS 2.2 is still a separate draft with no attached build.",
         "2026-09-02..08: built from ~/old-swift/MURDL in one session: code review fixes, board counts, timers, scores, layouts, keyboard window, MurdlCore package + Windows CI, MurdlBridge C ABI, Avalonia desktop app, Mac App Store submission.",
         "Self-playing web showcase with an accuracy slider lives in Showcase/murdl_spectator.html and as a claude.ai artifact.",
@@ -2430,7 +2595,7 @@
       "kind": "library",
       "cluster": "PickleFamilia",
       "status": "active",
-      "lastModified": "2026-10-24",
+      "lastModified": "2026-12-20",
       "repo": "~/picklefamilia-core",
       "bundleId": null,
       "release": "Private package (github:billdonner/picklefamilia-core), builds and tests on macOS; Linux CI workflow written, needs the PORTFOLIO_READ_TOKEN secret (all path deps are private).",
@@ -2444,6 +2609,7 @@
         "github": "https://github.com/billdonner/picklefamilia-core"
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 62 commits since 2026-10-24, last 2026-12-20: Talk's wording rules (speakable replies, spoken marking, names as hints), member profiles and picture cache, the admin's Needs you list and draft page, launch with no signal, and Linux and Android build fixes.",
         "Depends on ../collective-engine/CollectiveKit by path; swift-crypto off Apple platforms.",
         "Android toolchain spike not started; no Swift SDK for Android installed."
       ]
@@ -2454,7 +2620,7 @@
       "kind": "docs",
       "cluster": "PickleFamilia",
       "status": "active",
-      "lastModified": "2026-10-24",
+      "lastModified": "2026-11-25",
       "repo": "~/picklefamilia",
       "bundleId": null,
       "release": "Private repo (github:billdonner/picklefamilia) holding the family README; nothing that compiles.",
@@ -2464,7 +2630,9 @@
         "github": "https://github.com/billdonner/picklefamilia",
         "familySite": "https://picklefamilia.com/"
       },
-      "notes": []
+      "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 14 documentation commits since 2026-10-24, last 2026-11-25: cost at scale and pricing (founding price capped at 20 members, decided 2026-11-15), the court availability ADR, MAINTAINING.md, and a note that the Android Companion uses the shared-list API with Firebase push built but production delivery not verified."
+      ]
     },
     {
       "id": "systrix",
@@ -2504,7 +2672,7 @@
       "kind": "tool",
       "cluster": "Infrastructure",
       "status": "active",
-      "lastModified": "2026-11-15",
+      "lastModified": "2026-12-19",
       "repo": "~/masterindex",
       "bundleId": null,
       "release": "Public GitHub repository with a GitHub Pages site; no build or deployed runtime of its own.",
@@ -2516,6 +2684,7 @@
         "appStore": null
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): Refreshed 2026-12-25: every indexed local repository compared with its recorded date, and all App Store Connect records re-read through the API.",
         "2026-11-15: feed schema 1.2 adds per-project open sessions, the intake location and pending ideas. agent-sessions publishes current/sessions.json straight to GitHub when the set of open sessions changes. intake/index.json has an inbox for ideas sent from the phone.",
         "2026-11-15: tools/project_monitor.py takes --root and works on any index with this layout. staging/ is a second, invented index for testing, published at /staging/current/monitor.json with its own ledger. Each published feed names itself and says where its edits are saved.",
         "2026-11-15: added as its own entity at the owner's request so the project that tracks the portfolio is itself tracked."
@@ -2537,8 +2706,9 @@
         "github": "https://github.com/billdonner/mahjong-for-men"
       },
       "release": "Version 0.5.0 (build 34) builds and runs locally on iPhone simulator and Mac; the seven-phase, twenty-one-mission campaign plus three Table Night replays is playable. Shown on screen as PaJong (MenJong until build 33). Not on TestFlight; no App Store Connect record.",
-      "lastModified": "2026-11-19",
+      "lastModified": "2026-12-13",
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 15 commits since 2026-11-19; 0.5.0 (34), last commit 2026-12-13. The on-screen name is PaJong (it was MenJong from build 22 to 33). No App Store Connect record exists.",
         "2026-11-15 (owner decisions): American Mahjong (the card-based game). \"A male slant\" means the tutorial has a video-game feel. iPhone and Mac are built together from the start with separate interfaces, not one shared layout; the Mac app gets a full menu system. The app is to have a relationship to Screenker (not yet defined). Android is a possible later platform.",
         "2026-11-15 (version 0.2): the full tutorial is playable on both platforms: six phases, fifteen short missions, ending in a hand at a practice table. It uses its own practice card, not the National Mah Jongg League card. Owner direction: lessons stay short and pithy, and short AI-generated videos may illustrate them later. XcodeGen project with a shared MenjongKit package and separate iOS and Mac interface folders.",
         "Created through MasterIndex Project Intake.",
@@ -2613,6 +2783,7 @@
         "webApp": null
       },
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): ASC: macOS 1.0 PREPARE_FOR_SUBMISSION, build 25 uploaded 2026-12-02 VALID. No commits since the recorded date.",
         "2026-12-02 (owner wording): 1041soft.com describes this app only as \"Private app for friends of Nick\" (a card on 1041soft.com/testflight/, marked By invitation, with no link). Do not add a longer description or an invitation link there.",
         "2026-12-02 (owner decisions): the library is streamed, never downloaded; the full-download option was removed from the app in build 25. No store release of any kind, on any platform. Phones, tablets and TVs get a web app that works in any current browser and is shown on a TV by screen mirroring; it uses the same codes and the same encrypted files. links.webApp is null until the page is uploaded and checked.",
         "2026-12-02: the master copy of the pictures is the encrypted disk image ~/Downloads/NicksPicks-Library.dmg on Bill's Mac; the streamed files are made from it with site/stream.sh and the Keychain item \"NicksPicks stream key\", which must be kept. Uploads to the web host are run by Bill (site/upload_stream.sh, site/upload.sh); the SFTP password is never given to an agent. The web host blocked this Mac for about an hour after some 56,000 quick requests, so do not bulk-check it.",
@@ -2624,7 +2795,7 @@
       "id": "voicekit-project",
       "name": "VoiceKit",
       "kind": "package",
-      "status": "incubating",
+      "status": "active",
       "cluster": "Incubator",
       "repo": "~/voicekit",
       "bundleId": null,
@@ -2633,9 +2804,10 @@
       "links": {
         "github": "https://github.com/billdonner/voicekit"
       },
-      "release": "Idea captured and repository scaffolded; no release posture selected.",
-      "lastModified": "2026-12-13",
+      "release": "A Swift package with no release of its own; consumed by path from GoodSums, TriviMatic and PickleFamilia Companion.",
+      "lastModified": "2026-12-22",
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 54 commits since 2026-12-13. It now carries the audio engine taken in from the trivia prototype (VoiceEngine, AppleTranscriber, 2026-12-19), pausing and resuming when a call or another app takes the audio, early answers, and CarLook (a colour and moving picture per conversation state for a car's screen). Whisper was dropped; Apple's on-device recogniser is the only one. Requests are tracked as GitHub issues since 2026-12-19. Three apps build on it: GoodSums, TriviMatic and PickleFamilia Companion's PickleTalk.",
         "Created through MasterIndex Project Intake.",
         "Choose the initial user/platform and product-line posture.",
         "Confirm the project kind before its first implementation milestone.",
@@ -2654,18 +2826,21 @@
       "id": "sums-project",
       "name": "GoodSums",
       "kind": "app",
-      "status": "incubating",
+      "status": "testflight-internal",
       "cluster": "Incubator",
       "repo": "~/sums",
-      "bundleId": null,
+      "bundleId": "com.billdonner.goodsums",
       "description": "Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app.",
-      "dependencies": [],
+      "dependencies": [
+        "voicekit"
+      ],
       "links": {
         "github": "https://github.com/billdonner/sums"
       },
-      "release": "Idea captured and repository scaffolded; no release posture selected.",
-      "lastModified": "2026-12-13",
+      "release": "TestFlight internal only: build 22 (2026-12-15) is VALID in App Store Connect, version 1.0 PREPARE_FOR_SUBMISSION. Development is at build 47 (2026-12-22) on the owner's phone. Not submitted for review.",
+      "lastModified": "2026-12-22",
       "notes": [
+        "2026-12-25 (observed from local git and the App Store Connect API): 44 commits since 2026-12-13; project.yml 1.0.0 (47), iOS 27 required since build 39. App Store Connect has a GoodSums record (app 6847431745, iOS 1.0 PREPARE_FOR_SUBMISSION); build 22 was uploaded 2026-12-15 and is VALID; the repo's AGENTS.md says it is in an internal TestFlight group of one. A CarPlay voice screen drives the same game (build 24 on, 2026-12-18), signed with the CarPlay Voice-Based Conversation entitlement. Several children take turns, with names set on the phone or by voice.",
         "Created through MasterIndex Project Intake.",
         "Choose the initial user/platform and product-line posture.",
         "Confirm the project kind before its first implementation milestone.",
@@ -2878,7 +3053,7 @@
     {
       "repo": "~/flywall",
       "branch": "main",
-      "last2026Commit": "2026-11-15",
+      "last2026Commit": "2026-12-14",
       "kind": "local operations tool / service",
       "role": "1041soft Infrastructure Desk: read-only Fly account status board, run locally and hosted as bd-flywall; source in private github:billdonner/flywall"
     },
@@ -2892,7 +3067,7 @@
     {
       "repo": "~/app-feedback",
       "branch": "main",
-      "last2026Commit": "2026-08-22",
+      "last2026Commit": "2026-11-18",
       "kind": "local operations tool",
       "role": "Active local all-app feedback collector and triage dashboard with client-encrypted iCloud Drive recovery snapshots; source mirrored in private github:billdonner/app-feedback"
     },
@@ -2913,7 +3088,7 @@
     {
       "repo": "~/100Burfords",
       "branch": "main",
-      "last2026Commit": "2026-09-05",
+      "last2026Commit": "2026-09-07",
       "kind": "app",
       "role": "ASC-mapped iOS app, sale-ready in ASC"
     },
@@ -2927,14 +3102,14 @@
     {
       "repo": "~/CourtScheduler",
       "branch": "main",
-      "last2026Commit": "2026-05-01",
+      "last2026Commit": "2026-10-24",
       "kind": "shared package",
       "role": "PickledBalls scheduling dependency"
     },
     {
       "repo": "~/Flyz",
       "branch": "main",
-      "last2026Commit": "2026-08-11",
+      "last2026Commit": "2026-05-20",
       "kind": "deployment/config",
       "role": "Fly deployment support repo"
     },
@@ -2947,8 +3122,8 @@
     },
     {
       "repo": "~/peerlink",
-      "branch": "unknown",
-      "last2026Commit": "not available locally",
+      "branch": "main",
+      "last2026Commit": "2026-09-14",
       "kind": "shared package",
       "role": "PickledBalls local-network PeerLink dependency; expected by project.yml but missing on this machine"
     },
@@ -2990,7 +3165,7 @@
     {
       "repo": "~/clubsync",
       "branch": "main",
-      "last2026Commit": "2026-04-30",
+      "last2026Commit": "2026-11-15",
       "kind": "deferred backend",
       "role": "Retained for possible PickledBalls v2 work; application tier is not deployed"
     },
@@ -3011,21 +3186,21 @@
     {
       "repo": "~/grubber",
       "branch": "main",
-      "last2026Commit": "2026-08-09",
+      "last2026Commit": "2026-11-15",
       "kind": "backend/service",
       "role": "Live transcript and M3 trend-analysis service with budget-gated LLM enrichment"
     },
     {
       "repo": "~/kinflash",
       "branch": "main",
-      "last2026Commit": "2026-09-02",
+      "last2026Commit": "2026-09-08",
       "kind": "app",
       "role": "ASC-mapped KinFlash app"
     },
     {
       "repo": "~/hoabooklet",
       "branch": "main",
-      "last2026Commit": "2026-08-27",
+      "last2026Commit": "2026-12-20",
       "kind": "app",
       "role": "ASC-mapped macOS+iOS directory-book app HOABooklet (renamed from Mallinbook/bookmaker-app; new ASC record 6806080022)"
     },
@@ -3038,36 +3213,36 @@
     },
     {
       "repo": "~/nagz",
-      "branch": "main",
+      "branch": "dev/session-58",
       "last2026Commit": "2026-04-20",
       "kind": "umbrella/docs repo",
       "role": "Cross-product docs hub"
     },
     {
       "repo": "~/nagz-ai",
-      "branch": "main",
-      "last2026Commit": "2026-08-01",
+      "branch": "dev/session-58",
+      "last2026Commit": "2026-07-27",
       "kind": "shared package",
       "role": "Nagz AI dependency"
     },
     {
       "repo": "~/nagz-ios",
-      "branch": "main",
-      "last2026Commit": "2026-08-01",
+      "branch": "dev/session-58",
+      "last2026Commit": "2026-05-12",
       "kind": "legacy app",
       "role": "Working legacy family-communications reference for the SharedSpaceLab successor effort"
     },
     {
       "repo": "~/nagz-web",
-      "branch": "main",
-      "last2026Commit": "2026-08-01",
+      "branch": "dev/session-58",
+      "last2026Commit": "2026-11-15",
       "kind": "web app",
       "role": "Nagz web client"
     },
     {
       "repo": "~/nagzerver",
-      "branch": "main",
-      "last2026Commit": "2026-08-01",
+      "branch": "feat/pickle-signups",
+      "last2026Commit": "2026-06-30",
       "kind": "backend",
       "role": "Mixed live Nagz, PickledBalls, PickleFamilia, workin On, and residual clubwatch backend; deployed source recovery preserved on recovery/deployed-2026-06-30"
     },
@@ -3081,7 +3256,7 @@
     {
       "repo": "~/pickledballs",
       "branch": "main",
-      "last2026Commit": "2026-08-13",
+      "last2026Commit": "2026-12-24",
       "kind": "app",
       "role": "ASC-mapped PickledBalls app"
     },
@@ -3094,22 +3269,22 @@
     },
     {
       "repo": "~/qross",
-      "branch": "palette-tournament",
-      "last2026Commit": "2026-08-02",
+      "branch": "chatgame-voice-prototypes",
+      "last2026Commit": "2026-12-22",
       "kind": "app",
       "role": "ASC-mapped Qross app"
     },
     {
       "repo": "~/qross-data",
       "branch": "main",
-      "last2026Commit": "2026-08-22",
+      "last2026Commit": "2026-05-27",
       "kind": "data/support",
       "role": "Qross pulse and data repo"
     },
     {
       "repo": "~/server-monitor",
       "branch": "main",
-      "last2026Commit": "2026-08-14",
+      "last2026Commit": "2026-11-15",
       "kind": "monitoring service",
       "role": "Live operations dashboard with corrected seven-target production probes"
     },
@@ -3122,8 +3297,8 @@
     },
     {
       "repo": "~/workinon",
-      "branch": "main (release tracks it; feat/github-tabs deleted 2026-09-07)",
-      "last2026Commit": "2026-09-07",
+      "branch": "main",
+      "last2026Commit": "2026-11-15",
       "kind": "app",
       "role": "ASC-mapped workin On app; TestFlight-only; Xcode Cloud archive lane from `release`; MasterIndex board merged into the shipping line"
     },
@@ -3144,7 +3319,7 @@
     {
       "repo": "~/1041soft",
       "branch": "main",
-      "last2026Commit": "2026-09-03",
+      "last2026Commit": "2026-11-18",
       "kind": "business/admin",
       "role": "1041Soft formation and product-planning repository; Step 8 (Apple org conversion) go-ahead sent and Mercury payout bank set 2026-09-03"
     },
@@ -3164,29 +3339,29 @@
     },
     {
       "repo": "~/masterindex",
-      "branch": "wip/workinon-2026-08-03",
-      "last2026Commit": "2026-08-13",
+      "branch": "main",
+      "last2026Commit": "2026-12-19",
       "kind": "inventory",
       "role": "Canonical portfolio inventory and presentation site"
     },
     {
       "repo": "~/oenora",
       "branch": "main",
-      "last2026Commit": "2026-08-13",
+      "last2026Commit": "2026-10-11",
       "kind": "app",
       "role": "ASC-mapped iOS build 5 plus native Developer ID macOS cellar app; CloudKit sync verified"
     },
     {
       "repo": "~/pfolio-app",
-      "branch": "main",
-      "last2026Commit": "2026-08-30",
+      "branch": "feat/onboarding",
+      "last2026Commit": "2026-10-14",
       "kind": "app",
       "role": "ASC-mapped native iOS and macOS Pfoliolio client"
     },
     {
       "repo": "~/pfolio",
-      "branch": "feat/family-files",
-      "last2026Commit": "2026-10-25",
+      "branch": "main",
+      "last2026Commit": "2026-11-15",
       "kind": "backend",
       "role": "Active local source for the deployed Pfoliolio backend, including named local portfolio-family fixtures"
     },
@@ -3200,21 +3375,21 @@
     {
       "repo": "~/server-monitor-ios",
       "branch": "main",
-      "last2026Commit": "2026-08-11",
+      "last2026Commit": "2026-02-27",
       "kind": "app",
       "role": "ASC-mapped Zerver Monitor iPhone, widget, and watch client"
     },
     {
       "repo": "~/screenker",
       "branch": "main",
-      "last2026Commit": "2026-09-30",
+      "last2026Commit": "2026-11-16",
       "kind": "app",
       "role": "ASC-mapped macOS screenshot studio; verified local checkout under ~/screenker"
     },
     {
       "repo": "~/drumbeats",
       "branch": "main",
-      "last2026Commit": "2026-09-05",
+      "last2026Commit": "2026-09-30",
       "kind": "app",
       "role": "ASC-mapped AmenBeats iOS app"
     },
@@ -3256,21 +3431,21 @@
     {
       "repo": "~/collective-engine",
       "branch": "main",
-      "last2026Commit": "2026-08-22",
+      "last2026Commit": "2026-12-24",
       "kind": "backend/service",
       "role": "Deployed multi-tenant pickleball scheduling engine with auction, review, MCP operations, and canonical verified handoff payloads"
     },
     {
       "repo": "~/collective-comms",
       "branch": "main",
-      "last2026Commit": "2026-08-22",
+      "last2026Commit": "2026-10-24",
       "kind": "local operations tool",
       "role": "Dedicated-Mac, approval-gated Apple Messages communications utility with explicit carrier configuration and visible send failures"
     },
     {
       "repo": "~/review-authority",
       "branch": "main",
-      "last2026Commit": "2026-08-22",
+      "last2026Commit": "2026-11-15",
       "kind": "local review infrastructure",
       "role": "Active deterministic, read-only build-review controller with bounded evidence, cloud critic adapters, and append-only audit records"
     },
@@ -3284,35 +3459,35 @@
     {
       "repo": "~/mahjong-for-men",
       "branch": "main",
-      "last2026Commit": "2026-11-15",
+      "last2026Commit": "2026-12-13",
       "kind": "app/incubator",
       "role": "A Mahjong tutorial with a male slant. Probably an iPhone app, maybe a Mac app too, and maybe an Android app later."
     },
     {
       "repo": "~/nickspicks",
       "branch": "main",
-      "last2026Commit": "2026-11-30",
+      "last2026Commit": "2026-12-02",
       "kind": "app",
       "role": "NicksPicks Mac app, the older Python viewer and MCP server, and the download page source for billdonner.com/nickspicks. Private GitHub repository since 2026-12-01."
     },
     {
       "repo": "~/camera-stream",
       "branch": "main",
-      "last2026Commit": "2026-12-03",
+      "last2026Commit": "2026-12-10",
       "kind": "app",
       "role": "CameraStream iOS and Android apps, the Swift ingest server, and the CSTR protocol with its Swift and Kotlin codecs and conformance vectors. Private GitHub repository."
     },
     {
       "repo": "~/voicekit",
       "branch": "main",
-      "last2026Commit": "2026-12-13",
+      "last2026Commit": "2026-12-22",
       "kind": "package/incubator",
       "role": "Shared Swift package for voice-only app modes: on-device speech in, system voice out, audio session rules, turn-taking loop, spoken-number parsing. Used by GoodSums first, then PickleFamilia's Talk mode and possibly DoubleQross; later the CarPlay voice screen."
     },
     {
       "repo": "~/sums",
       "branch": "main",
-      "last2026Commit": "2026-12-13",
+      "last2026Commit": "2026-12-22",
       "kind": "app/incubator",
       "role": "Voice-only sums game for 5 year olds, for iPhone and iPad: asks a sum aloud, hears the answer, says right or try again. No account, no network. Built on VoiceKit as its reference app."
     }
@@ -3518,6 +3693,26 @@
       "kind": "1041soft-company-email-established",
       "observedAt": "2026-09-20",
       "summary": "1041Soft LLC company email is fully operational as of 2026-09-20. Namecheap Private Email Launch plan (one 5 GB mailbox, bill@1041soft.com) renewed for a year on 2026-09-19 (order 214573002). Role addresses support@, info@ and finance@1041soft.com are free aliases on that mailbox. All 1041soft.com mail forwards to billdonner@gmail.com (proven by Gmail send-as verification codes); Gmail labels 1041Soft/Support, Info, Apple, Finance with filters on the original To address and on Apple/vendor sender domains do the triage; Gmail can send as all four addresses through mail.privateemail.com:465. Operational fact for any agent: Private Email IMAP/SMTP accept only an app password (webmail Settings > Security > App Passwords), never the mailbox password, and the SMTP username is always bill@1041soft.com even when sending as an alias. Owner chose not to change contact emails at Mercury, Namecheap or Twilio; vendor mail is caught by the Finance sender-domain filter, and Twilio (which emails nothing) is polled by API in the daily 8:30 AM Chicago check. Same day: every ASC app's TestFlight feedback email is support@1041soft.com and every App Review / Beta App Review contact email is info@1041soft.com (34 fields via API, all 200); Oenora's TestFlight feedback email, previously the collaborator's, was switched to support@1041soft.com as well."
+    },
+    {
+      "kind": "local-path-missing",
+      "observedAt": "2026-12-25",
+      "summary": "Recorded local paths that do not exist on this Mac: cardz-studio-ios-app (~/cardz-studio-ios); conversationlab-package (~/Documents/Codex/Experiments/ConversationLab); coordinationlab-package (~/Documents/Codex/Experiments/CoordinationLab); picklefortunes-app (~/picklefortunes); sharedspace-lab (~/Documents/Codex/Experiments/SharedSpaceLab). All five are retired entries; full-history bundles for each are in ~/archive/bundles (cardz-studio-ios-20260727, picklefortunes-20260802, sharedspacelab-20261115, conversationlab-20261115, coordinationlab-20261115)."
+    },
+    {
+      "kind": "asc-removed",
+      "observedAt": "2026-12-25",
+      "summary": "Four mapped App Store Connect records were not returned by the API on 2026-12-25: SharedSpaceLab, Famster, PickleFamilia, Cardz Studio. They are kept in ascApps.mapped with presentInAsc false. Whether each was removed by the owner or is merely hidden from the API key was not established."
+    },
+    {
+      "kind": "version-build-drift",
+      "observedAt": "2026-12-25",
+      "summary": "Local version or build is ahead of anything in App Store Connect for: PickleFamilia Companion (1.1 build 471 local, 441 uploaded, no 1.1 record), HOABooklet (build 38 local, 27 uploaded), GoodSums (47 local, 22 uploaded), TriviMatic (46 or later local, 33 uploaded), MURDL 16 (2.4 in project.yml, 2.2 on sale), DoubleQross (1.1.1 in project.yml, 1.1 on sale). Medium Raw is the reverse: build 16 uploaded, 14 in the local clone."
+    },
+    {
+      "kind": "not-checked",
+      "observedAt": "2026-12-25",
+      "summary": "This refresh read local git and App Store Connect only. Fly deployments, public links, TestFlight group membership and GitHub remotes not cloned here were not checked; services keep their earlier observation dates."
     }
   ],
   "taskRegistry": {
